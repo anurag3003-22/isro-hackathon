@@ -1,0 +1,21 @@
+{
+  "tree_canopy": {
+    "per_10pct_cover": -1.4,
+    "unit": "°C per +10% canopy cover",
+    "note": "EPA/i-Tree urban forestry studies"
+  },
+  "cool_roof": {
+    "per_10pct_adoption": -0.6,
+    "unit": "°C area-avg per +10% roof adoption (albedo 0.15→0.6)",
+    "note": "Cool roof albedo studies"
+  },
+  "green_roof": {
+    "per_10pct_adoption": -0.4,
+    "unit": "°C area-avg per +10% adoption"
+  },
+  "water_feature": {
+    "fixed_effect": -1.2,
+    "radius_m": 250,
+    "unit": "°C within 250m of new water feature"
+  }
+}

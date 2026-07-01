@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg-void: #05070D;
+  --color-bg-panel: #0B0F1A;
+  --color-bg-panel-raised: #11162A;
+  --color-border-glow: rgba(45, 212, 191, 0.15);
+  
+  --color-isro-orange: #FF7A1A;
+  --color-isro-orange-glow: #FF9F4D;
+  --color-cyan-tech: #2DD4BF;
+  --color-cyan-glow: #5EEAD4;
+  --color-deep-blue: #1E3A8A;
+  --color-success-green: #34D399;
+  --color-alert-red: #FB6B6B;
+  
+  --color-text-primary: #F4F6FB;
+  --color-text-secondary: #9AA4BD;
+  --color-text-muted: #5C6584;
+
+  /* Heat thermal scale */
+  --color-heat-1: #2563EB;
+  --color-heat-2: #38BDF8;
+  --color-heat-3: #FACC15;
+  --color-heat-4: #FB923C;
+  --color-heat-5: #EF4444;
+
+  --font-space: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", "Space Mono", monospace;
+  
+  --animate-starfield-slow: drift-slow 120s linear infinite;
+  --animate-orbit-spin: orbit-spin 60s linear infinite;
+  --animate-satellite-spin: satellite-spin 12s linear infinite;
+  --animate-pulse-glow: pulse-glow 3s ease-in-out infinite;
+
+  @keyframes drift-slow {
+    from { transform: translateY(0px) rotate(0deg); }
+    to { transform: translateY(-2000px) rotate(10deg); }
+  }
+  @keyframes orbit-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes satellite-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.15; box-shadow: 0 0 15px rgba(45, 212, 191, 0.15); }
+    50% { opacity: 0.35; box-shadow: 0 0 30px rgba(45, 212, 191, 0.35); }
+  }
+}
+
+/* Custom Base styles */
+@layer base {
+  html, body {
+    background-color: var(--color-bg-void);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-space);
+  }
+  
+  /* Telemetry text formatting */
+  .telemetry-text {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(11, 15, 26, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(45, 212, 191, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-panel:hover {
+  border-color: rgba(45, 212, 191, 0.3);
+  box-shadow: 0 0 24px rgba(45, 212, 191, 0.2);
+}
+
+.glass-panel-raised {
+  background: rgba(17, 22, 42, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 122, 26, 0.25);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* Orbit background motif */
+.orbit-motif {
+  position: absolute;
+  border: 1px dashed rgba(45, 212, 191, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Starfield Generator */
+.starfield-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.stars-small {
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  box-shadow: 
+    50vw 10vh #fff, 10vw 30vh #fff, 90vw 25vh rgba(255,255,255,0.4),
+    35vw 45vh #fff, 75vw 55vh rgba(255,255,255,0.6), 20vw 70vh #fff,
+    85vw 80vh #fff, 60vw 90vh rgba(255,255,255,0.5), 45vw 20vh #fff,
+    15vw 85vh rgba(255,255,255,0.3), 70vw 15vh #fff, 95vw 65vh #fff;
+  opacity: 0.3;
+}
+
+/* Leaflet Customizations for Dark Mission Control Theme */
+.leaflet-container {
+  background: #05070D !important;
+  font-family: var(--font-body);
+}
+
+.leaflet-bar {
+  border: 1px solid rgba(45, 212, 191, 0.2) !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+  background: #0B0F1A !important;
+}
+
+.leaflet-bar a {
+  background-color: #0B0F1A !important;
+  color: #F4F6FB !important;
+  border-bottom: 1px solid rgba(45, 212, 191, 0.2) !important;
+  transition: all 0.2s ease;
+}
+
+.leaflet-bar a:hover {
+  background-color: #1E3A8A !important;
+  color: #2DD4BF !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(11, 15, 26, 0.8) !important;
+  color: #5C6584 !important;
+  border-top-left-radius: 4px;
+}
+
+.leaflet-control-attribution a {
+  color: #2DD4BF !important;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05070D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #11162A;
+  border: 1px solid rgba(45, 212, 191, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1E3A8A;
+  border-color: rgba(45, 212, 191, 0.3);
+}
+
+/* Map slider overlay split-screen styles */
+.split-map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.split-slider-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #2DD4BF;
+  cursor: ew-resize;
+  z-index: 1000;
+  box-shadow: 0 0 10px #2DD4BF, 0 0 20px #2DD4BF;
+}
+
+.split-slider-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #0B0F1A;
+  border: 2px solid #2DD4BF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2DD4BF;
+  cursor: ew-resize;
+  box-shadow: 0 0 15px rgba(45, 212, 191, 0.5);
+  z-index: 1001;
+}
+
+/* Recharts Tooltip styling override */
+.recharts-default-tooltip {
+  background-color: #0B0F1A !important;
+  border: 1px solid rgba(45, 212, 191, 0.2) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+}
+
+.recharts-tooltip-item-name, .recharts-tooltip-item-value {
+  color: #F4F6FB !important;
+}
+
+/* Confetti container (if needed) */
+.confetti-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+}

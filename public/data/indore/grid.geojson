@@ -1,0 +1,8825 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "indore_0_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.6496
+            ],
+            [
+              75.7977,
+              22.6496
+            ],
+            [
+              75.7977,
+              22.6596
+            ],
+            [
+              75.7877,
+              22.6596
+            ],
+            [
+              75.7877,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_0",
+        "row": 0,
+        "col": 0,
+        "ndvi": 0.618,
+        "impervious_pct": 26.5,
+        "building_density": 0.24,
+        "dist_to_water_m": 2258,
+        "dist_to_green_m": 871,
+        "albedo_proxy": 0.296,
+        "baseline_lst": 26,
+        "predicted_lst": 26,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.6496
+            ],
+            [
+              75.80770000000001,
+              22.6496
+            ],
+            [
+              75.80770000000001,
+              22.6596
+            ],
+            [
+              75.7977,
+              22.6596
+            ],
+            [
+              75.7977,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_1",
+        "row": 0,
+        "col": 1,
+        "ndvi": 0.573,
+        "impervious_pct": 28.3,
+        "building_density": 0.26,
+        "dist_to_water_m": 1988,
+        "dist_to_green_m": 697,
+        "albedo_proxy": 0.31,
+        "baseline_lst": 26.2,
+        "predicted_lst": 26.47,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.6496
+            ],
+            [
+              75.8177,
+              22.6496
+            ],
+            [
+              75.8177,
+              22.6596
+            ],
+            [
+              75.8077,
+              22.6596
+            ],
+            [
+              75.8077,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_2",
+        "row": 0,
+        "col": 2,
+        "ndvi": 0.545,
+        "impervious_pct": 30.5,
+        "building_density": 0.25,
+        "dist_to_water_m": 1779,
+        "dist_to_green_m": 588,
+        "albedo_proxy": 0.311,
+        "baseline_lst": 26.32,
+        "predicted_lst": 26.62,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.6496
+            ],
+            [
+              75.82770000000001,
+              22.6496
+            ],
+            [
+              75.82770000000001,
+              22.6596
+            ],
+            [
+              75.8177,
+              22.6596
+            ],
+            [
+              75.8177,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_3",
+        "row": 0,
+        "col": 3,
+        "ndvi": 0.513,
+        "impervious_pct": 37.2,
+        "building_density": 0.31,
+        "dist_to_water_m": 1574,
+        "dist_to_green_m": 674,
+        "albedo_proxy": 0.271,
+        "baseline_lst": 26.69,
+        "predicted_lst": 26.45,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.6496
+            ],
+            [
+              75.83770000000001,
+              22.6496
+            ],
+            [
+              75.83770000000001,
+              22.6596
+            ],
+            [
+              75.82770000000001,
+              22.6596
+            ],
+            [
+              75.82770000000001,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_4",
+        "row": 0,
+        "col": 4,
+        "ndvi": 0.496,
+        "impervious_pct": 35.4,
+        "building_density": 0.34,
+        "dist_to_water_m": 1536,
+        "dist_to_green_m": 803,
+        "albedo_proxy": 0.293,
+        "baseline_lst": 26.48,
+        "predicted_lst": 26.18,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.6496
+            ],
+            [
+              75.8477,
+              22.6496
+            ],
+            [
+              75.8477,
+              22.6596
+            ],
+            [
+              75.8377,
+              22.6596
+            ],
+            [
+              75.8377,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_5",
+        "row": 0,
+        "col": 5,
+        "ndvi": 0.488,
+        "impervious_pct": 41.7,
+        "building_density": 0.36,
+        "dist_to_water_m": 1494,
+        "dist_to_green_m": 1074,
+        "albedo_proxy": 0.275,
+        "baseline_lst": 27.7,
+        "predicted_lst": 27.7,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.6496
+            ],
+            [
+              75.85770000000001,
+              22.6496
+            ],
+            [
+              75.85770000000001,
+              22.6596
+            ],
+            [
+              75.8477,
+              22.6596
+            ],
+            [
+              75.8477,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_6",
+        "row": 0,
+        "col": 6,
+        "ndvi": 0.343,
+        "impervious_pct": 54.1,
+        "building_density": 0.45,
+        "dist_to_water_m": 1481,
+        "dist_to_green_m": 1307,
+        "albedo_proxy": 0.236,
+        "baseline_lst": 30.43,
+        "predicted_lst": 30.71,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.6496
+            ],
+            [
+              75.8677,
+              22.6496
+            ],
+            [
+              75.8677,
+              22.6596
+            ],
+            [
+              75.8577,
+              22.6596
+            ],
+            [
+              75.8577,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_7",
+        "row": 0,
+        "col": 7,
+        "ndvi": 0.433,
+        "impervious_pct": 41.9,
+        "building_density": 0.35,
+        "dist_to_water_m": 1639,
+        "dist_to_green_m": 1570,
+        "albedo_proxy": 0.256,
+        "baseline_lst": 27.73,
+        "predicted_lst": 27.91,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.6496
+            ],
+            [
+              75.8777,
+              22.6496
+            ],
+            [
+              75.8777,
+              22.6596
+            ],
+            [
+              75.8677,
+              22.6596
+            ],
+            [
+              75.8677,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_8",
+        "row": 0,
+        "col": 8,
+        "ndvi": 0.432,
+        "impervious_pct": 51,
+        "building_density": 0.45,
+        "dist_to_water_m": 1797,
+        "dist_to_green_m": 1859,
+        "albedo_proxy": 0.243,
+        "baseline_lst": 28.76,
+        "predicted_lst": 28.64,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.6496
+            ],
+            [
+              75.88770000000001,
+              22.6496
+            ],
+            [
+              75.88770000000001,
+              22.6596
+            ],
+            [
+              75.8777,
+              22.6596
+            ],
+            [
+              75.8777,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_9",
+        "row": 0,
+        "col": 9,
+        "ndvi": 0.389,
+        "impervious_pct": 48.4,
+        "building_density": 0.42,
+        "dist_to_water_m": 1992,
+        "dist_to_green_m": 1713,
+        "albedo_proxy": 0.261,
+        "baseline_lst": 28.91,
+        "predicted_lst": 28.94,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.6496
+            ],
+            [
+              75.8977,
+              22.6496
+            ],
+            [
+              75.8977,
+              22.6596
+            ],
+            [
+              75.8877,
+              22.6596
+            ],
+            [
+              75.8877,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_10",
+        "row": 0,
+        "col": 10,
+        "ndvi": 0.416,
+        "impervious_pct": 47,
+        "building_density": 0.38,
+        "dist_to_water_m": 2244,
+        "dist_to_green_m": 1567,
+        "albedo_proxy": 0.251,
+        "baseline_lst": 29.36,
+        "predicted_lst": 29.25,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.6496
+            ],
+            [
+              75.9077,
+              22.6496
+            ],
+            [
+              75.9077,
+              22.6596
+            ],
+            [
+              75.8977,
+              22.6596
+            ],
+            [
+              75.8977,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_11",
+        "row": 0,
+        "col": 11,
+        "ndvi": 0.431,
+        "impervious_pct": 44.4,
+        "building_density": 0.38,
+        "dist_to_water_m": 2585,
+        "dist_to_green_m": 1441,
+        "albedo_proxy": 0.252,
+        "baseline_lst": 29.17,
+        "predicted_lst": 29.14,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.6496
+            ],
+            [
+              75.91770000000001,
+              22.6496
+            ],
+            [
+              75.91770000000001,
+              22.6596
+            ],
+            [
+              75.9077,
+              22.6596
+            ],
+            [
+              75.9077,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_12",
+        "row": 0,
+        "col": 12,
+        "ndvi": 0.481,
+        "impervious_pct": 42.5,
+        "building_density": 0.34,
+        "dist_to_water_m": 2889,
+        "dist_to_green_m": 1453,
+        "albedo_proxy": 0.254,
+        "baseline_lst": 27.83,
+        "predicted_lst": 27.72,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_0_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.6496
+            ],
+            [
+              75.9277,
+              22.6496
+            ],
+            [
+              75.9277,
+              22.6596
+            ],
+            [
+              75.9177,
+              22.6596
+            ],
+            [
+              75.9177,
+              22.6496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_0_13",
+        "row": 0,
+        "col": 13,
+        "ndvi": 0.445,
+        "impervious_pct": 47.3,
+        "building_density": 0.43,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 1450,
+        "albedo_proxy": 0.256,
+        "baseline_lst": 28.96,
+        "predicted_lst": 28.99,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.6596
+            ],
+            [
+              75.7977,
+              22.6596
+            ],
+            [
+              75.7977,
+              22.669600000000003
+            ],
+            [
+              75.7877,
+              22.669600000000003
+            ],
+            [
+              75.7877,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_0",
+        "row": 1,
+        "col": 0,
+        "ndvi": 0.472,
+        "impervious_pct": 45.1,
+        "building_density": 0.44,
+        "dist_to_water_m": 2050,
+        "dist_to_green_m": 707,
+        "albedo_proxy": 0.266,
+        "baseline_lst": 28.15,
+        "predicted_lst": 28.05,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.6596
+            ],
+            [
+              75.80770000000001,
+              22.6596
+            ],
+            [
+              75.80770000000001,
+              22.669600000000003
+            ],
+            [
+              75.7977,
+              22.669600000000003
+            ],
+            [
+              75.7977,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_1",
+        "row": 1,
+        "col": 1,
+        "ndvi": 0.421,
+        "impervious_pct": 47.5,
+        "building_density": 0.43,
+        "dist_to_water_m": 1828,
+        "dist_to_green_m": 420,
+        "albedo_proxy": 0.249,
+        "baseline_lst": 28.08,
+        "predicted_lst": 27.86,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.6596
+            ],
+            [
+              75.8177,
+              22.6596
+            ],
+            [
+              75.8177,
+              22.669600000000003
+            ],
+            [
+              75.8077,
+              22.669600000000003
+            ],
+            [
+              75.8077,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_2",
+        "row": 1,
+        "col": 2,
+        "ndvi": 0.471,
+        "impervious_pct": 39.4,
+        "building_density": 0.36,
+        "dist_to_water_m": 1543,
+        "dist_to_green_m": 337,
+        "albedo_proxy": 0.289,
+        "baseline_lst": 27.42,
+        "predicted_lst": 27.54,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.6596
+            ],
+            [
+              75.82770000000001,
+              22.6596
+            ],
+            [
+              75.82770000000001,
+              22.669600000000003
+            ],
+            [
+              75.8177,
+              22.669600000000003
+            ],
+            [
+              75.8177,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_3",
+        "row": 1,
+        "col": 3,
+        "ndvi": 0.403,
+        "impervious_pct": 45.5,
+        "building_density": 0.43,
+        "dist_to_water_m": 1268,
+        "dist_to_green_m": 410,
+        "albedo_proxy": 0.242,
+        "baseline_lst": 27.89,
+        "predicted_lst": 27.75,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.6596
+            ],
+            [
+              75.83770000000001,
+              22.6596
+            ],
+            [
+              75.83770000000001,
+              22.669600000000003
+            ],
+            [
+              75.82770000000001,
+              22.669600000000003
+            ],
+            [
+              75.82770000000001,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_4",
+        "row": 1,
+        "col": 4,
+        "ndvi": 0.318,
+        "impervious_pct": 60.2,
+        "building_density": 0.58,
+        "dist_to_water_m": 1132,
+        "dist_to_green_m": 688,
+        "albedo_proxy": 0.227,
+        "baseline_lst": 30.88,
+        "predicted_lst": 31.14,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.6596
+            ],
+            [
+              75.8477,
+              22.6596
+            ],
+            [
+              75.8477,
+              22.669600000000003
+            ],
+            [
+              75.8377,
+              22.669600000000003
+            ],
+            [
+              75.8377,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_5",
+        "row": 1,
+        "col": 5,
+        "ndvi": 0.443,
+        "impervious_pct": 40.9,
+        "building_density": 0.38,
+        "dist_to_water_m": 1055,
+        "dist_to_green_m": 953,
+        "albedo_proxy": 0.256,
+        "baseline_lst": 27.74,
+        "predicted_lst": 27.91,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.6596
+            ],
+            [
+              75.85770000000001,
+              22.6596
+            ],
+            [
+              75.85770000000001,
+              22.669600000000003
+            ],
+            [
+              75.8477,
+              22.669600000000003
+            ],
+            [
+              75.8477,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_6",
+        "row": 1,
+        "col": 6,
+        "ndvi": 0.324,
+        "impervious_pct": 55.8,
+        "building_density": 0.47,
+        "dist_to_water_m": 1183,
+        "dist_to_green_m": 1242,
+        "albedo_proxy": 0.233,
+        "baseline_lst": 29.66,
+        "predicted_lst": 29.38,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.6596
+            ],
+            [
+              75.8677,
+              22.6596
+            ],
+            [
+              75.8677,
+              22.669600000000003
+            ],
+            [
+              75.8577,
+              22.669600000000003
+            ],
+            [
+              75.8577,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_7",
+        "row": 1,
+        "col": 7,
+        "ndvi": 0.428,
+        "impervious_pct": 45.8,
+        "building_density": 0.44,
+        "dist_to_water_m": 1360,
+        "dist_to_green_m": 1474,
+        "albedo_proxy": 0.238,
+        "baseline_lst": 28.58,
+        "predicted_lst": 28.49,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.6596
+            ],
+            [
+              75.8777,
+              22.6596
+            ],
+            [
+              75.8777,
+              22.669600000000003
+            ],
+            [
+              75.8677,
+              22.669600000000003
+            ],
+            [
+              75.8677,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_8",
+        "row": 1,
+        "col": 8,
+        "ndvi": 0.381,
+        "impervious_pct": 56.8,
+        "building_density": 0.51,
+        "dist_to_water_m": 1556,
+        "dist_to_green_m": 1665,
+        "albedo_proxy": 0.22,
+        "baseline_lst": 29.42,
+        "predicted_lst": 29.23,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.6596
+            ],
+            [
+              75.88770000000001,
+              22.6596
+            ],
+            [
+              75.88770000000001,
+              22.669600000000003
+            ],
+            [
+              75.8777,
+              22.669600000000003
+            ],
+            [
+              75.8777,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_9",
+        "row": 1,
+        "col": 9,
+        "ndvi": 0.306,
+        "impervious_pct": 61,
+        "building_density": 0.57,
+        "dist_to_water_m": 1794,
+        "dist_to_green_m": 1425,
+        "albedo_proxy": 0.225,
+        "baseline_lst": 30.66,
+        "predicted_lst": 30.56,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.6596
+            ],
+            [
+              75.8977,
+              22.6596
+            ],
+            [
+              75.8977,
+              22.669600000000003
+            ],
+            [
+              75.8877,
+              22.669600000000003
+            ],
+            [
+              75.8877,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_10",
+        "row": 1,
+        "col": 10,
+        "ndvi": 0.315,
+        "impervious_pct": 57,
+        "building_density": 0.47,
+        "dist_to_water_m": 2094,
+        "dist_to_green_m": 1342,
+        "albedo_proxy": 0.217,
+        "baseline_lst": 30.95,
+        "predicted_lst": 30.91,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.6596
+            ],
+            [
+              75.9077,
+              22.6596
+            ],
+            [
+              75.9077,
+              22.669600000000003
+            ],
+            [
+              75.8977,
+              22.669600000000003
+            ],
+            [
+              75.8977,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_11",
+        "row": 1,
+        "col": 11,
+        "ndvi": 0.436,
+        "impervious_pct": 43.9,
+        "building_density": 0.37,
+        "dist_to_water_m": 2371,
+        "dist_to_green_m": 1203,
+        "albedo_proxy": 0.272,
+        "baseline_lst": 28.32,
+        "predicted_lst": 28.52,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.6596
+            ],
+            [
+              75.91770000000001,
+              22.6596
+            ],
+            [
+              75.91770000000001,
+              22.669600000000003
+            ],
+            [
+              75.9077,
+              22.669600000000003
+            ],
+            [
+              75.9077,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_12",
+        "row": 1,
+        "col": 12,
+        "ndvi": 0.429,
+        "impervious_pct": 46.6,
+        "building_density": 0.43,
+        "dist_to_water_m": 2696,
+        "dist_to_green_m": 1173,
+        "albedo_proxy": 0.262,
+        "baseline_lst": 29.16,
+        "predicted_lst": 29.42,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_1_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.6596
+            ],
+            [
+              75.9277,
+              22.6596
+            ],
+            [
+              75.9277,
+              22.669600000000003
+            ],
+            [
+              75.9177,
+              22.669600000000003
+            ],
+            [
+              75.9177,
+              22.6596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_1_13",
+        "row": 1,
+        "col": 13,
+        "ndvi": 0.412,
+        "impervious_pct": 47.7,
+        "building_density": 0.44,
+        "dist_to_water_m": 2974,
+        "dist_to_green_m": 1166,
+        "albedo_proxy": 0.257,
+        "baseline_lst": 29.21,
+        "predicted_lst": 29.2,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.6696
+            ],
+            [
+              75.7977,
+              22.6696
+            ],
+            [
+              75.7977,
+              22.6796
+            ],
+            [
+              75.7877,
+              22.6796
+            ],
+            [
+              75.7877,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_0",
+        "row": 2,
+        "col": 0,
+        "ndvi": 0.53,
+        "impervious_pct": 39.6,
+        "building_density": 0.39,
+        "dist_to_water_m": 1892,
+        "dist_to_green_m": 595,
+        "albedo_proxy": 0.263,
+        "baseline_lst": 27.48,
+        "predicted_lst": 27.65,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.6696
+            ],
+            [
+              75.80770000000001,
+              22.6696
+            ],
+            [
+              75.80770000000001,
+              22.6796
+            ],
+            [
+              75.7977,
+              22.6796
+            ],
+            [
+              75.7977,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_1",
+        "row": 2,
+        "col": 1,
+        "ndvi": 0.408,
+        "impervious_pct": 54.8,
+        "building_density": 0.48,
+        "dist_to_water_m": 1611,
+        "dist_to_green_m": 332,
+        "albedo_proxy": 0.244,
+        "baseline_lst": 29.45,
+        "predicted_lst": 29.49,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.6696
+            ],
+            [
+              75.8177,
+              22.6696
+            ],
+            [
+              75.8177,
+              22.6796
+            ],
+            [
+              75.8077,
+              22.6796
+            ],
+            [
+              75.8077,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_2",
+        "row": 2,
+        "col": 2,
+        "ndvi": 0.361,
+        "impervious_pct": 51.4,
+        "building_density": 0.46,
+        "dist_to_water_m": 1310,
+        "dist_to_green_m": 56,
+        "albedo_proxy": 0.237,
+        "baseline_lst": 28.23,
+        "predicted_lst": 28.32,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.6696
+            ],
+            [
+              75.82770000000001,
+              22.6696
+            ],
+            [
+              75.82770000000001,
+              22.6796
+            ],
+            [
+              75.8177,
+              22.6796
+            ],
+            [
+              75.8177,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_3",
+        "row": 2,
+        "col": 3,
+        "ndvi": 0.42,
+        "impervious_pct": 43.3,
+        "building_density": 0.43,
+        "dist_to_water_m": 1050,
+        "dist_to_green_m": 305,
+        "albedo_proxy": 0.255,
+        "baseline_lst": 27.56,
+        "predicted_lst": 27.51,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.6696
+            ],
+            [
+              75.83770000000001,
+              22.6696
+            ],
+            [
+              75.83770000000001,
+              22.6796
+            ],
+            [
+              75.82770000000001,
+              22.6796
+            ],
+            [
+              75.82770000000001,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_4",
+        "row": 2,
+        "col": 4,
+        "ndvi": 0.311,
+        "impervious_pct": 57.5,
+        "building_density": 0.54,
+        "dist_to_water_m": 842,
+        "dist_to_green_m": 602,
+        "albedo_proxy": 0.197,
+        "baseline_lst": 30.01,
+        "predicted_lst": 29.89,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.6696
+            ],
+            [
+              75.8477,
+              22.6696
+            ],
+            [
+              75.8477,
+              22.6796
+            ],
+            [
+              75.8377,
+              22.6796
+            ],
+            [
+              75.8377,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_5",
+        "row": 2,
+        "col": 5,
+        "ndvi": 0.308,
+        "impervious_pct": 63.8,
+        "building_density": 0.61,
+        "dist_to_water_m": 748,
+        "dist_to_green_m": 899,
+        "albedo_proxy": 0.195,
+        "baseline_lst": 30.17,
+        "predicted_lst": 30.27,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.6696
+            ],
+            [
+              75.85770000000001,
+              22.6696
+            ],
+            [
+              75.85770000000001,
+              22.6796
+            ],
+            [
+              75.8477,
+              22.6796
+            ],
+            [
+              75.8477,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_6",
+        "row": 2,
+        "col": 6,
+        "ndvi": 0.342,
+        "impervious_pct": 61.6,
+        "building_density": 0.54,
+        "dist_to_water_m": 812,
+        "dist_to_green_m": 1193,
+        "albedo_proxy": 0.195,
+        "baseline_lst": 30.13,
+        "predicted_lst": 30.28,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.6696
+            ],
+            [
+              75.8677,
+              22.6696
+            ],
+            [
+              75.8677,
+              22.6796
+            ],
+            [
+              75.8577,
+              22.6796
+            ],
+            [
+              75.8577,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_7",
+        "row": 2,
+        "col": 7,
+        "ndvi": 0.333,
+        "impervious_pct": 62.3,
+        "building_density": 0.56,
+        "dist_to_water_m": 1074,
+        "dist_to_green_m": 1440,
+        "albedo_proxy": 0.183,
+        "baseline_lst": 31.01,
+        "predicted_lst": 30.88,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.6696
+            ],
+            [
+              75.8777,
+              22.6696
+            ],
+            [
+              75.8777,
+              22.6796
+            ],
+            [
+              75.8677,
+              22.6796
+            ],
+            [
+              75.8677,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_8",
+        "row": 2,
+        "col": 8,
+        "ndvi": 0.303,
+        "impervious_pct": 66.4,
+        "building_density": 0.58,
+        "dist_to_water_m": 1319,
+        "dist_to_green_m": 1449,
+        "albedo_proxy": 0.203,
+        "baseline_lst": 31.02,
+        "predicted_lst": 31.23,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.6696
+            ],
+            [
+              75.88770000000001,
+              22.6696
+            ],
+            [
+              75.88770000000001,
+              22.6796
+            ],
+            [
+              75.8777,
+              22.6796
+            ],
+            [
+              75.8777,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_9",
+        "row": 2,
+        "col": 9,
+        "ndvi": 0.332,
+        "impervious_pct": 60.2,
+        "building_density": 0.56,
+        "dist_to_water_m": 1613,
+        "dist_to_green_m": 1209,
+        "albedo_proxy": 0.218,
+        "baseline_lst": 30.36,
+        "predicted_lst": 30.56,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.6696
+            ],
+            [
+              75.8977,
+              22.6696
+            ],
+            [
+              75.8977,
+              22.6796
+            ],
+            [
+              75.8877,
+              22.6796
+            ],
+            [
+              75.8877,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_10",
+        "row": 2,
+        "col": 10,
+        "ndvi": 0.27,
+        "impervious_pct": 68.1,
+        "building_density": 0.61,
+        "dist_to_water_m": 1906,
+        "dist_to_green_m": 1041,
+        "albedo_proxy": 0.189,
+        "baseline_lst": 31.6,
+        "predicted_lst": 31.74,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.6696
+            ],
+            [
+              75.9077,
+              22.6696
+            ],
+            [
+              75.9077,
+              22.6796
+            ],
+            [
+              75.8977,
+              22.6796
+            ],
+            [
+              75.8977,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_11",
+        "row": 2,
+        "col": 11,
+        "ndvi": 0.314,
+        "impervious_pct": 60.1,
+        "building_density": 0.59,
+        "dist_to_water_m": 2252,
+        "dist_to_green_m": 937,
+        "albedo_proxy": 0.2,
+        "baseline_lst": 31.37,
+        "predicted_lst": 31.18,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.6696
+            ],
+            [
+              75.91770000000001,
+              22.6696
+            ],
+            [
+              75.91770000000001,
+              22.6796
+            ],
+            [
+              75.9077,
+              22.6796
+            ],
+            [
+              75.9077,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_12",
+        "row": 2,
+        "col": 12,
+        "ndvi": 0.421,
+        "impervious_pct": 49.4,
+        "building_density": 0.44,
+        "dist_to_water_m": 2506,
+        "dist_to_green_m": 888,
+        "albedo_proxy": 0.228,
+        "baseline_lst": 29.53,
+        "predicted_lst": 29.42,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_2_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.6696
+            ],
+            [
+              75.9277,
+              22.6696
+            ],
+            [
+              75.9277,
+              22.6796
+            ],
+            [
+              75.9177,
+              22.6796
+            ],
+            [
+              75.9177,
+              22.6696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_2_13",
+        "row": 2,
+        "col": 13,
+        "ndvi": 0.372,
+        "impervious_pct": 51.2,
+        "building_density": 0.5,
+        "dist_to_water_m": 2567,
+        "dist_to_green_m": 954,
+        "albedo_proxy": 0.248,
+        "baseline_lst": 29.39,
+        "predicted_lst": 29.62,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.6796
+            ],
+            [
+              75.7977,
+              22.6796
+            ],
+            [
+              75.7977,
+              22.689600000000002
+            ],
+            [
+              75.7877,
+              22.689600000000002
+            ],
+            [
+              75.7877,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_0",
+        "row": 3,
+        "col": 0,
+        "ndvi": 0.47,
+        "impervious_pct": 42.2,
+        "building_density": 0.36,
+        "dist_to_water_m": 1872,
+        "dist_to_green_m": 637,
+        "albedo_proxy": 0.248,
+        "baseline_lst": 28.16,
+        "predicted_lst": 28.45,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.6796
+            ],
+            [
+              75.80770000000001,
+              22.6796
+            ],
+            [
+              75.80770000000001,
+              22.689600000000002
+            ],
+            [
+              75.7977,
+              22.689600000000002
+            ],
+            [
+              75.7977,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_1",
+        "row": 3,
+        "col": 1,
+        "ndvi": 0.384,
+        "impervious_pct": 57.7,
+        "building_density": 0.55,
+        "dist_to_water_m": 1481,
+        "dist_to_green_m": 465,
+        "albedo_proxy": 0.206,
+        "baseline_lst": 30.04,
+        "predicted_lst": 30.26,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.6796
+            ],
+            [
+              75.8177,
+              22.6796
+            ],
+            [
+              75.8177,
+              22.689600000000002
+            ],
+            [
+              75.8077,
+              22.689600000000002
+            ],
+            [
+              75.8077,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_2",
+        "row": 3,
+        "col": 2,
+        "ndvi": 0.4,
+        "impervious_pct": 53.5,
+        "building_density": 0.52,
+        "dist_to_water_m": 1142,
+        "dist_to_green_m": 367,
+        "albedo_proxy": 0.235,
+        "baseline_lst": 28.99,
+        "predicted_lst": 29.22,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.6796
+            ],
+            [
+              75.82770000000001,
+              22.6796
+            ],
+            [
+              75.82770000000001,
+              22.689600000000002
+            ],
+            [
+              75.8177,
+              22.689600000000002
+            ],
+            [
+              75.8177,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_3",
+        "row": 3,
+        "col": 3,
+        "ndvi": 0.366,
+        "impervious_pct": 51.2,
+        "building_density": 0.47,
+        "dist_to_water_m": 798,
+        "dist_to_green_m": 480,
+        "albedo_proxy": 0.236,
+        "baseline_lst": 28.91,
+        "predicted_lst": 28.8,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.6796
+            ],
+            [
+              75.83770000000001,
+              22.6796
+            ],
+            [
+              75.83770000000001,
+              22.689600000000002
+            ],
+            [
+              75.82770000000001,
+              22.689600000000002
+            ],
+            [
+              75.82770000000001,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_4",
+        "row": 3,
+        "col": 4,
+        "ndvi": 0.272,
+        "impervious_pct": 67.9,
+        "building_density": 0.64,
+        "dist_to_water_m": 550,
+        "dist_to_green_m": 709,
+        "albedo_proxy": 0.182,
+        "baseline_lst": 30.89,
+        "predicted_lst": 31.17,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.6796
+            ],
+            [
+              75.8477,
+              22.6796
+            ],
+            [
+              75.8477,
+              22.689600000000002
+            ],
+            [
+              75.8377,
+              22.689600000000002
+            ],
+            [
+              75.8377,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_5",
+        "row": 3,
+        "col": 5,
+        "ndvi": 0.303,
+        "impervious_pct": 66.4,
+        "building_density": 0.66,
+        "dist_to_water_m": 447,
+        "dist_to_green_m": 956,
+        "albedo_proxy": 0.18,
+        "baseline_lst": 30.92,
+        "predicted_lst": 30.77,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.6796
+            ],
+            [
+              75.85770000000001,
+              22.6796
+            ],
+            [
+              75.85770000000001,
+              22.689600000000002
+            ],
+            [
+              75.8477,
+              22.689600000000002
+            ],
+            [
+              75.8477,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_6",
+        "row": 3,
+        "col": 6,
+        "ndvi": 0.298,
+        "impervious_pct": 63.2,
+        "building_density": 0.55,
+        "dist_to_water_m": 507,
+        "dist_to_green_m": 1170,
+        "albedo_proxy": 0.218,
+        "baseline_lst": 30.42,
+        "predicted_lst": 30.57,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.6796
+            ],
+            [
+              75.8677,
+              22.6796
+            ],
+            [
+              75.8677,
+              22.689600000000002
+            ],
+            [
+              75.8577,
+              22.689600000000002
+            ],
+            [
+              75.8577,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_7",
+        "row": 3,
+        "col": 7,
+        "ndvi": 0.295,
+        "impervious_pct": 60.8,
+        "building_density": 0.51,
+        "dist_to_water_m": 834,
+        "dist_to_green_m": 1487,
+        "albedo_proxy": 0.196,
+        "baseline_lst": 30.79,
+        "predicted_lst": 30.74,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.6796
+            ],
+            [
+              75.8777,
+              22.6796
+            ],
+            [
+              75.8777,
+              22.689600000000002
+            ],
+            [
+              75.8677,
+              22.689600000000002
+            ],
+            [
+              75.8677,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_8",
+        "row": 3,
+        "col": 8,
+        "ndvi": 0.217,
+        "impervious_pct": 68.4,
+        "building_density": 0.67,
+        "dist_to_water_m": 1158,
+        "dist_to_green_m": 1266,
+        "albedo_proxy": 0.195,
+        "baseline_lst": 32.47,
+        "predicted_lst": 32.36,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.6796
+            ],
+            [
+              75.88770000000001,
+              22.6796
+            ],
+            [
+              75.88770000000001,
+              22.689600000000002
+            ],
+            [
+              75.8777,
+              22.689600000000002
+            ],
+            [
+              75.8777,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_9",
+        "row": 3,
+        "col": 9,
+        "ndvi": 0.267,
+        "impervious_pct": 63.4,
+        "building_density": 0.63,
+        "dist_to_water_m": 1476,
+        "dist_to_green_m": 1046,
+        "albedo_proxy": 0.211,
+        "baseline_lst": 31.31,
+        "predicted_lst": 31.24,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.6796
+            ],
+            [
+              75.8977,
+              22.6796
+            ],
+            [
+              75.8977,
+              22.689600000000002
+            ],
+            [
+              75.8877,
+              22.689600000000002
+            ],
+            [
+              75.8877,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_10",
+        "row": 3,
+        "col": 10,
+        "ndvi": 0.341,
+        "impervious_pct": 59.5,
+        "building_density": 0.5,
+        "dist_to_water_m": 1799,
+        "dist_to_green_m": 879,
+        "albedo_proxy": 0.228,
+        "baseline_lst": 30.24,
+        "predicted_lst": 30.24,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.6796
+            ],
+            [
+              75.9077,
+              22.6796
+            ],
+            [
+              75.9077,
+              22.689600000000002
+            ],
+            [
+              75.8977,
+              22.689600000000002
+            ],
+            [
+              75.8977,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_11",
+        "row": 3,
+        "col": 11,
+        "ndvi": 0.394,
+        "impervious_pct": 48.1,
+        "building_density": 0.4,
+        "dist_to_water_m": 2118,
+        "dist_to_green_m": 669,
+        "albedo_proxy": 0.24,
+        "baseline_lst": 29.45,
+        "predicted_lst": 29.63,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.6796
+            ],
+            [
+              75.91770000000001,
+              22.6796
+            ],
+            [
+              75.91770000000001,
+              22.689600000000002
+            ],
+            [
+              75.9077,
+              22.689600000000002
+            ],
+            [
+              75.9077,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_12",
+        "row": 3,
+        "col": 12,
+        "ndvi": 0.37,
+        "impervious_pct": 56.3,
+        "building_density": 0.47,
+        "dist_to_water_m": 2134,
+        "dist_to_green_m": 632,
+        "albedo_proxy": 0.209,
+        "baseline_lst": 29.98,
+        "predicted_lst": 29.95,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_3_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.6796
+            ],
+            [
+              75.9277,
+              22.6796
+            ],
+            [
+              75.9277,
+              22.689600000000002
+            ],
+            [
+              75.9177,
+              22.689600000000002
+            ],
+            [
+              75.9177,
+              22.6796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_3_13",
+        "row": 3,
+        "col": 13,
+        "ndvi": 0.386,
+        "impervious_pct": 53.7,
+        "building_density": 0.53,
+        "dist_to_water_m": 2269,
+        "dist_to_green_m": 683,
+        "albedo_proxy": 0.215,
+        "baseline_lst": 29.43,
+        "predicted_lst": 29.21,
+        "ward_name": "Bhawarkuan (South)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.6896
+            ],
+            [
+              75.7977,
+              22.6896
+            ],
+            [
+              75.7977,
+              22.6996
+            ],
+            [
+              75.7877,
+              22.6996
+            ],
+            [
+              75.7877,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_0",
+        "row": 4,
+        "col": 0,
+        "ndvi": 0.422,
+        "impervious_pct": 46.4,
+        "building_density": 0.4,
+        "dist_to_water_m": 1848,
+        "dist_to_green_m": 829,
+        "albedo_proxy": 0.238,
+        "baseline_lst": 29.1,
+        "predicted_lst": 28.89,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.6896
+            ],
+            [
+              75.80770000000001,
+              22.6896
+            ],
+            [
+              75.80770000000001,
+              22.6996
+            ],
+            [
+              75.7977,
+              22.6996
+            ],
+            [
+              75.7977,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_1",
+        "row": 4,
+        "col": 1,
+        "ndvi": 0.438,
+        "impervious_pct": 48.5,
+        "building_density": 0.48,
+        "dist_to_water_m": 1413,
+        "dist_to_green_m": 640,
+        "albedo_proxy": 0.241,
+        "baseline_lst": 27.78,
+        "predicted_lst": 27.93,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.6896
+            ],
+            [
+              75.8177,
+              22.6896
+            ],
+            [
+              75.8177,
+              22.6996
+            ],
+            [
+              75.8077,
+              22.6996
+            ],
+            [
+              75.8077,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_2",
+        "row": 4,
+        "col": 2,
+        "ndvi": 0.355,
+        "impervious_pct": 58.1,
+        "building_density": 0.55,
+        "dist_to_water_m": 1089,
+        "dist_to_green_m": 587,
+        "albedo_proxy": 0.229,
+        "baseline_lst": 30.19,
+        "predicted_lst": 30.37,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.6896
+            ],
+            [
+              75.82770000000001,
+              22.6896
+            ],
+            [
+              75.82770000000001,
+              22.6996
+            ],
+            [
+              75.8177,
+              22.6996
+            ],
+            [
+              75.8177,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_3",
+        "row": 4,
+        "col": 3,
+        "ndvi": 0.332,
+        "impervious_pct": 55.4,
+        "building_density": 0.49,
+        "dist_to_water_m": 768,
+        "dist_to_green_m": 708,
+        "albedo_proxy": 0.226,
+        "baseline_lst": 29.02,
+        "predicted_lst": 28.75,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.6896
+            ],
+            [
+              75.83770000000001,
+              22.6896
+            ],
+            [
+              75.83770000000001,
+              22.6996
+            ],
+            [
+              75.82770000000001,
+              22.6996
+            ],
+            [
+              75.82770000000001,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_4",
+        "row": 4,
+        "col": 4,
+        "ndvi": 0.201,
+        "impervious_pct": 78.8,
+        "building_density": 0.69,
+        "dist_to_water_m": 445,
+        "dist_to_green_m": 829,
+        "albedo_proxy": 0.131,
+        "baseline_lst": 31.95,
+        "predicted_lst": 31.85,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.6896
+            ],
+            [
+              75.8477,
+              22.6896
+            ],
+            [
+              75.8477,
+              22.6996
+            ],
+            [
+              75.8377,
+              22.6996
+            ],
+            [
+              75.8377,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_5",
+        "row": 4,
+        "col": 5,
+        "ndvi": 0.231,
+        "impervious_pct": 68.2,
+        "building_density": 0.64,
+        "dist_to_water_m": 50,
+        "dist_to_green_m": 1086,
+        "albedo_proxy": 0.18,
+        "baseline_lst": 30.73,
+        "predicted_lst": 30.46,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.6896
+            ],
+            [
+              75.85770000000001,
+              22.6896
+            ],
+            [
+              75.85770000000001,
+              22.6996
+            ],
+            [
+              75.8477,
+              22.6996
+            ],
+            [
+              75.8477,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_6",
+        "row": 4,
+        "col": 6,
+        "ndvi": 0.209,
+        "impervious_pct": 76.8,
+        "building_density": 0.73,
+        "dist_to_water_m": 443,
+        "dist_to_green_m": 1330,
+        "albedo_proxy": 0.14,
+        "baseline_lst": 32.75,
+        "predicted_lst": 32.52,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.6896
+            ],
+            [
+              75.8677,
+              22.6896
+            ],
+            [
+              75.8677,
+              22.6996
+            ],
+            [
+              75.8577,
+              22.6996
+            ],
+            [
+              75.8577,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_7",
+        "row": 4,
+        "col": 7,
+        "ndvi": 0.146,
+        "impervious_pct": 84.5,
+        "building_density": 0.81,
+        "dist_to_water_m": 708,
+        "dist_to_green_m": 1500,
+        "albedo_proxy": 0.124,
+        "baseline_lst": 34.03,
+        "predicted_lst": 33.82,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.6896
+            ],
+            [
+              75.8777,
+              22.6896
+            ],
+            [
+              75.8777,
+              22.6996
+            ],
+            [
+              75.8677,
+              22.6996
+            ],
+            [
+              75.8677,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_8",
+        "row": 4,
+        "col": 8,
+        "ndvi": 0.239,
+        "impervious_pct": 68.7,
+        "building_density": 0.61,
+        "dist_to_water_m": 1068,
+        "dist_to_green_m": 1244,
+        "albedo_proxy": 0.199,
+        "baseline_lst": 31.5,
+        "predicted_lst": 31.78,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.6896
+            ],
+            [
+              75.88770000000001,
+              22.6896
+            ],
+            [
+              75.88770000000001,
+              22.6996
+            ],
+            [
+              75.8777,
+              22.6996
+            ],
+            [
+              75.8777,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_9",
+        "row": 4,
+        "col": 9,
+        "ndvi": 0.227,
+        "impervious_pct": 72.4,
+        "building_density": 0.69,
+        "dist_to_water_m": 1419,
+        "dist_to_green_m": 960,
+        "albedo_proxy": 0.175,
+        "baseline_lst": 32.11,
+        "predicted_lst": 32.1,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.6896
+            ],
+            [
+              75.8977,
+              22.6896
+            ],
+            [
+              75.8977,
+              22.6996
+            ],
+            [
+              75.8877,
+              22.6996
+            ],
+            [
+              75.8877,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_10",
+        "row": 4,
+        "col": 10,
+        "ndvi": 0.284,
+        "impervious_pct": 65,
+        "building_density": 0.65,
+        "dist_to_water_m": 1761,
+        "dist_to_green_m": 697,
+        "albedo_proxy": 0.185,
+        "baseline_lst": 31.1,
+        "predicted_lst": 30.94,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.6896
+            ],
+            [
+              75.9077,
+              22.6896
+            ],
+            [
+              75.9077,
+              22.6996
+            ],
+            [
+              75.8977,
+              22.6996
+            ],
+            [
+              75.8977,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_11",
+        "row": 4,
+        "col": 11,
+        "ndvi": 0.274,
+        "impervious_pct": 66.9,
+        "building_density": 0.62,
+        "dist_to_water_m": 1777,
+        "dist_to_green_m": 421,
+        "albedo_proxy": 0.195,
+        "baseline_lst": 31.67,
+        "predicted_lst": 31.8,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.6896
+            ],
+            [
+              75.91770000000001,
+              22.6896
+            ],
+            [
+              75.91770000000001,
+              22.6996
+            ],
+            [
+              75.9077,
+              22.6996
+            ],
+            [
+              75.9077,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_12",
+        "row": 4,
+        "col": 12,
+        "ndvi": 0.371,
+        "impervious_pct": 50.4,
+        "building_density": 0.48,
+        "dist_to_water_m": 1841,
+        "dist_to_green_m": 326,
+        "albedo_proxy": 0.244,
+        "baseline_lst": 29.28,
+        "predicted_lst": 29.13,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_4_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.6896
+            ],
+            [
+              75.9277,
+              22.6896
+            ],
+            [
+              75.9277,
+              22.6996
+            ],
+            [
+              75.9177,
+              22.6996
+            ],
+            [
+              75.9177,
+              22.6896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_4_13",
+        "row": 4,
+        "col": 13,
+        "ndvi": 0.403,
+        "impervious_pct": 46.6,
+        "building_density": 0.41,
+        "dist_to_water_m": 1933,
+        "dist_to_green_m": 465,
+        "albedo_proxy": 0.248,
+        "baseline_lst": 28.28,
+        "predicted_lst": 28.21,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.6996
+            ],
+            [
+              75.7977,
+              22.6996
+            ],
+            [
+              75.7977,
+              22.709600000000002
+            ],
+            [
+              75.7877,
+              22.709600000000002
+            ],
+            [
+              75.7877,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_0",
+        "row": 5,
+        "col": 0,
+        "ndvi": 0.466,
+        "impervious_pct": 45.1,
+        "building_density": 0.43,
+        "dist_to_water_m": 1832,
+        "dist_to_green_m": 1033,
+        "albedo_proxy": 0.256,
+        "baseline_lst": 28.75,
+        "predicted_lst": 28.57,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.6996
+            ],
+            [
+              75.80770000000001,
+              22.6996
+            ],
+            [
+              75.80770000000001,
+              22.709600000000002
+            ],
+            [
+              75.7977,
+              22.709600000000002
+            ],
+            [
+              75.7977,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_1",
+        "row": 5,
+        "col": 1,
+        "ndvi": 0.386,
+        "impervious_pct": 50.8,
+        "building_density": 0.43,
+        "dist_to_water_m": 1487,
+        "dist_to_green_m": 971,
+        "albedo_proxy": 0.24,
+        "baseline_lst": 28.77,
+        "predicted_lst": 28.6,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.6996
+            ],
+            [
+              75.8177,
+              22.6996
+            ],
+            [
+              75.8177,
+              22.709600000000002
+            ],
+            [
+              75.8077,
+              22.709600000000002
+            ],
+            [
+              75.8077,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_2",
+        "row": 5,
+        "col": 2,
+        "ndvi": 0.381,
+        "impervious_pct": 53.3,
+        "building_density": 0.47,
+        "dist_to_water_m": 1123,
+        "dist_to_green_m": 912,
+        "albedo_proxy": 0.223,
+        "baseline_lst": 29.51,
+        "predicted_lst": 29.44,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.6996
+            ],
+            [
+              75.82770000000001,
+              22.6996
+            ],
+            [
+              75.82770000000001,
+              22.709600000000002
+            ],
+            [
+              75.8177,
+              22.709600000000002
+            ],
+            [
+              75.8177,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_3",
+        "row": 5,
+        "col": 3,
+        "ndvi": 0.274,
+        "impervious_pct": 70,
+        "building_density": 0.69,
+        "dist_to_water_m": 868,
+        "dist_to_green_m": 968,
+        "albedo_proxy": 0.185,
+        "baseline_lst": 31.02,
+        "predicted_lst": 31.13,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.6996
+            ],
+            [
+              75.83770000000001,
+              22.6996
+            ],
+            [
+              75.83770000000001,
+              22.709600000000002
+            ],
+            [
+              75.82770000000001,
+              22.709600000000002
+            ],
+            [
+              75.82770000000001,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_4",
+        "row": 5,
+        "col": 4,
+        "ndvi": 0.185,
+        "impervious_pct": 79.8,
+        "building_density": 0.77,
+        "dist_to_water_m": 558,
+        "dist_to_green_m": 1065,
+        "albedo_proxy": 0.16,
+        "baseline_lst": 32.62,
+        "predicted_lst": 32.35,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.6996
+            ],
+            [
+              75.8477,
+              22.6996
+            ],
+            [
+              75.8477,
+              22.709600000000002
+            ],
+            [
+              75.8377,
+              22.709600000000002
+            ],
+            [
+              75.8377,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_5",
+        "row": 5,
+        "col": 5,
+        "ndvi": 0.143,
+        "impervious_pct": 83.9,
+        "building_density": 0.76,
+        "dist_to_water_m": 376,
+        "dist_to_green_m": 1275,
+        "albedo_proxy": 0.132,
+        "baseline_lst": 32.92,
+        "predicted_lst": 32.95,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.6996
+            ],
+            [
+              75.85770000000001,
+              22.6996
+            ],
+            [
+              75.85770000000001,
+              22.709600000000002
+            ],
+            [
+              75.8477,
+              22.709600000000002
+            ],
+            [
+              75.8477,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_6",
+        "row": 5,
+        "col": 6,
+        "ndvi": 0.124,
+        "impervious_pct": 79.9,
+        "building_density": 0.78,
+        "dist_to_water_m": 589,
+        "dist_to_green_m": 1454,
+        "albedo_proxy": 0.159,
+        "baseline_lst": 33.63,
+        "predicted_lst": 33.9,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.6996
+            ],
+            [
+              75.8677,
+              22.6996
+            ],
+            [
+              75.8677,
+              22.709600000000002
+            ],
+            [
+              75.8577,
+              22.709600000000002
+            ],
+            [
+              75.8577,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_7",
+        "row": 5,
+        "col": 7,
+        "ndvi": 0.188,
+        "impervious_pct": 74.8,
+        "building_density": 0.73,
+        "dist_to_water_m": 797,
+        "dist_to_green_m": 1459,
+        "albedo_proxy": 0.183,
+        "baseline_lst": 32.75,
+        "predicted_lst": 32.81,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.6996
+            ],
+            [
+              75.8777,
+              22.6996
+            ],
+            [
+              75.8777,
+              22.709600000000002
+            ],
+            [
+              75.8677,
+              22.709600000000002
+            ],
+            [
+              75.8677,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_8",
+        "row": 5,
+        "col": 8,
+        "ndvi": 0.112,
+        "impervious_pct": 84.7,
+        "building_density": 0.83,
+        "dist_to_water_m": 1185,
+        "dist_to_green_m": 1207,
+        "albedo_proxy": 0.117,
+        "baseline_lst": 34.62,
+        "predicted_lst": 34.4,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.6996
+            ],
+            [
+              75.88770000000001,
+              22.6996
+            ],
+            [
+              75.88770000000001,
+              22.709600000000002
+            ],
+            [
+              75.8777,
+              22.709600000000002
+            ],
+            [
+              75.8777,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_9",
+        "row": 5,
+        "col": 9,
+        "ndvi": 0.167,
+        "impervious_pct": 78.5,
+        "building_density": 0.73,
+        "dist_to_water_m": 1501,
+        "dist_to_green_m": 918,
+        "albedo_proxy": 0.139,
+        "baseline_lst": 33.74,
+        "predicted_lst": 33.86,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.6996
+            ],
+            [
+              75.8977,
+              22.6996
+            ],
+            [
+              75.8977,
+              22.709600000000002
+            ],
+            [
+              75.8877,
+              22.709600000000002
+            ],
+            [
+              75.8877,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_10",
+        "row": 5,
+        "col": 10,
+        "ndvi": 0.29,
+        "impervious_pct": 64.1,
+        "building_density": 0.58,
+        "dist_to_water_m": 1482,
+        "dist_to_green_m": 604,
+        "albedo_proxy": 0.205,
+        "baseline_lst": 30.91,
+        "predicted_lst": 30.79,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.6996
+            ],
+            [
+              75.9077,
+              22.6996
+            ],
+            [
+              75.9077,
+              22.709600000000002
+            ],
+            [
+              75.8977,
+              22.709600000000002
+            ],
+            [
+              75.8977,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_11",
+        "row": 5,
+        "col": 11,
+        "ndvi": 0.341,
+        "impervious_pct": 58.4,
+        "building_density": 0.55,
+        "dist_to_water_m": 1454,
+        "dist_to_green_m": 327,
+        "albedo_proxy": 0.227,
+        "baseline_lst": 29.59,
+        "predicted_lst": 29.65,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.6996
+            ],
+            [
+              75.91770000000001,
+              22.6996
+            ],
+            [
+              75.91770000000001,
+              22.709600000000002
+            ],
+            [
+              75.9077,
+              22.709600000000002
+            ],
+            [
+              75.9077,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_12",
+        "row": 5,
+        "col": 12,
+        "ndvi": 0.312,
+        "impervious_pct": 57.8,
+        "building_density": 0.53,
+        "dist_to_water_m": 1532,
+        "dist_to_green_m": 50,
+        "albedo_proxy": 0.205,
+        "baseline_lst": 29.83,
+        "predicted_lst": 29.69,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_5_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.6996
+            ],
+            [
+              75.9277,
+              22.6996
+            ],
+            [
+              75.9277,
+              22.709600000000002
+            ],
+            [
+              75.9177,
+              22.709600000000002
+            ],
+            [
+              75.9177,
+              22.6996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_5_13",
+        "row": 5,
+        "col": 13,
+        "ndvi": 0.361,
+        "impervious_pct": 51.8,
+        "building_density": 0.42,
+        "dist_to_water_m": 1604,
+        "dist_to_green_m": 317,
+        "albedo_proxy": 0.218,
+        "baseline_lst": 29.55,
+        "predicted_lst": 29.57,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7096
+            ],
+            [
+              75.7977,
+              22.7096
+            ],
+            [
+              75.7977,
+              22.7196
+            ],
+            [
+              75.7877,
+              22.7196
+            ],
+            [
+              75.7877,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_0",
+        "row": 6,
+        "col": 0,
+        "ndvi": 0.46,
+        "impervious_pct": 40.1,
+        "building_density": 0.37,
+        "dist_to_water_m": 1973,
+        "dist_to_green_m": 1335,
+        "albedo_proxy": 0.258,
+        "baseline_lst": 27.91,
+        "predicted_lst": 27.77,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7096
+            ],
+            [
+              75.80770000000001,
+              22.7096
+            ],
+            [
+              75.80770000000001,
+              22.7196
+            ],
+            [
+              75.7977,
+              22.7196
+            ],
+            [
+              75.7977,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_1",
+        "row": 6,
+        "col": 1,
+        "ndvi": 0.311,
+        "impervious_pct": 60.2,
+        "building_density": 0.56,
+        "dist_to_water_m": 1572,
+        "dist_to_green_m": 1178,
+        "albedo_proxy": 0.191,
+        "baseline_lst": 31.21,
+        "predicted_lst": 31.2,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7096
+            ],
+            [
+              75.8177,
+              22.7096
+            ],
+            [
+              75.8177,
+              22.7196
+            ],
+            [
+              75.8077,
+              22.7196
+            ],
+            [
+              75.8077,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_2",
+        "row": 6,
+        "col": 2,
+        "ndvi": 0.305,
+        "impervious_pct": 66,
+        "building_density": 0.56,
+        "dist_to_water_m": 1356,
+        "dist_to_green_m": 1197,
+        "albedo_proxy": 0.192,
+        "baseline_lst": 30.97,
+        "predicted_lst": 31.14,
+        "ward_name": "Silicon City (South-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7096
+            ],
+            [
+              75.82770000000001,
+              22.7096
+            ],
+            [
+              75.82770000000001,
+              22.7196
+            ],
+            [
+              75.8177,
+              22.7196
+            ],
+            [
+              75.8177,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_3",
+        "row": 6,
+        "col": 3,
+        "ndvi": 0.202,
+        "impervious_pct": 71.9,
+        "building_density": 0.66,
+        "dist_to_water_m": 1089,
+        "dist_to_green_m": 1227,
+        "albedo_proxy": 0.187,
+        "baseline_lst": 32.03,
+        "predicted_lst": 31.74,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7096
+            ],
+            [
+              75.83770000000001,
+              22.7096
+            ],
+            [
+              75.83770000000001,
+              22.7196
+            ],
+            [
+              75.82770000000001,
+              22.7196
+            ],
+            [
+              75.82770000000001,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_4",
+        "row": 6,
+        "col": 4,
+        "ndvi": 0.141,
+        "impervious_pct": 83.7,
+        "building_density": 0.83,
+        "dist_to_water_m": 794,
+        "dist_to_green_m": 1298,
+        "albedo_proxy": 0.15,
+        "baseline_lst": 34.31,
+        "predicted_lst": 34.5,
+        "ward_name": "Annapurna (West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7096
+            ],
+            [
+              75.8477,
+              22.7096
+            ],
+            [
+              75.8477,
+              22.7196
+            ],
+            [
+              75.8377,
+              22.7196
+            ],
+            [
+              75.8377,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_5",
+        "row": 6,
+        "col": 5,
+        "ndvi": 0.216,
+        "impervious_pct": 77,
+        "building_density": 0.72,
+        "dist_to_water_m": 772,
+        "dist_to_green_m": 1464,
+        "albedo_proxy": 0.155,
+        "baseline_lst": 32.79,
+        "predicted_lst": 32.93,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7096
+            ],
+            [
+              75.85770000000001,
+              22.7096
+            ],
+            [
+              75.85770000000001,
+              22.7196
+            ],
+            [
+              75.8477,
+              22.7196
+            ],
+            [
+              75.8477,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_6",
+        "row": 6,
+        "col": 6,
+        "ndvi": 0.116,
+        "impervious_pct": 82,
+        "building_density": 0.73,
+        "dist_to_water_m": 828,
+        "dist_to_green_m": 1294,
+        "albedo_proxy": 0.13,
+        "baseline_lst": 33.62,
+        "predicted_lst": 33.65,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7096
+            ],
+            [
+              75.8677,
+              22.7096
+            ],
+            [
+              75.8677,
+              22.7196
+            ],
+            [
+              75.8577,
+              22.7196
+            ],
+            [
+              75.8577,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_7",
+        "row": 6,
+        "col": 7,
+        "ndvi": 0.062,
+        "impervious_pct": 89.9,
+        "building_density": 0.8,
+        "dist_to_water_m": 1064,
+        "dist_to_green_m": 1209,
+        "albedo_proxy": 0.1,
+        "baseline_lst": 35.16,
+        "predicted_lst": 35.12,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7096
+            ],
+            [
+              75.8777,
+              22.7096
+            ],
+            [
+              75.8777,
+              22.7196
+            ],
+            [
+              75.8677,
+              22.7196
+            ],
+            [
+              75.8677,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_8",
+        "row": 6,
+        "col": 8,
+        "ndvi": 0.187,
+        "impervious_pct": 72.4,
+        "building_density": 0.67,
+        "dist_to_water_m": 1313,
+        "dist_to_green_m": 1182,
+        "albedo_proxy": 0.151,
+        "baseline_lst": 33.3,
+        "predicted_lst": 33.12,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7096
+            ],
+            [
+              75.88770000000001,
+              22.7096
+            ],
+            [
+              75.88770000000001,
+              22.7196
+            ],
+            [
+              75.8777,
+              22.7196
+            ],
+            [
+              75.8777,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_9",
+        "row": 6,
+        "col": 9,
+        "ndvi": 0.165,
+        "impervious_pct": 82.4,
+        "building_density": 0.77,
+        "dist_to_water_m": 1293,
+        "dist_to_green_m": 947,
+        "albedo_proxy": 0.122,
+        "baseline_lst": 33.76,
+        "predicted_lst": 33.82,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7096
+            ],
+            [
+              75.8977,
+              22.7096
+            ],
+            [
+              75.8977,
+              22.7196
+            ],
+            [
+              75.8877,
+              22.7196
+            ],
+            [
+              75.8877,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_10",
+        "row": 6,
+        "col": 10,
+        "ndvi": 0.246,
+        "impervious_pct": 65.5,
+        "building_density": 0.62,
+        "dist_to_water_m": 1174,
+        "dist_to_green_m": 637,
+        "albedo_proxy": 0.19,
+        "baseline_lst": 31.42,
+        "predicted_lst": 31.28,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7096
+            ],
+            [
+              75.9077,
+              22.7096
+            ],
+            [
+              75.9077,
+              22.7196
+            ],
+            [
+              75.8977,
+              22.7196
+            ],
+            [
+              75.8977,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_11",
+        "row": 6,
+        "col": 11,
+        "ndvi": 0.252,
+        "impervious_pct": 65.7,
+        "building_density": 0.65,
+        "dist_to_water_m": 1073,
+        "dist_to_green_m": 445,
+        "albedo_proxy": 0.199,
+        "baseline_lst": 30.83,
+        "predicted_lst": 31.08,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7096
+            ],
+            [
+              75.91770000000001,
+              22.7096
+            ],
+            [
+              75.91770000000001,
+              22.7196
+            ],
+            [
+              75.9077,
+              22.7196
+            ],
+            [
+              75.9077,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_12",
+        "row": 6,
+        "col": 12,
+        "ndvi": 0.349,
+        "impervious_pct": 52.8,
+        "building_density": 0.49,
+        "dist_to_water_m": 1197,
+        "dist_to_green_m": 362,
+        "albedo_proxy": 0.22,
+        "baseline_lst": 28.53,
+        "predicted_lst": 28.81,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_6_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7096
+            ],
+            [
+              75.9277,
+              22.7096
+            ],
+            [
+              75.9277,
+              22.7196
+            ],
+            [
+              75.9177,
+              22.7196
+            ],
+            [
+              75.9177,
+              22.7096
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_6_13",
+        "row": 6,
+        "col": 13,
+        "ndvi": 0.355,
+        "impervious_pct": 56.9,
+        "building_density": 0.55,
+        "dist_to_water_m": 1294,
+        "dist_to_green_m": 467,
+        "albedo_proxy": 0.205,
+        "baseline_lst": 29.03,
+        "predicted_lst": 29.08,
+        "ward_name": "Palasia (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7196
+            ],
+            [
+              75.7977,
+              22.7196
+            ],
+            [
+              75.7977,
+              22.7296
+            ],
+            [
+              75.7877,
+              22.7296
+            ],
+            [
+              75.7877,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_0",
+        "row": 7,
+        "col": 0,
+        "ndvi": 0.369,
+        "impervious_pct": 53.5,
+        "building_density": 0.44,
+        "dist_to_water_m": 2073,
+        "dist_to_green_m": 1411,
+        "albedo_proxy": 0.246,
+        "baseline_lst": 29.59,
+        "predicted_lst": 29.84,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7196
+            ],
+            [
+              75.80770000000001,
+              22.7196
+            ],
+            [
+              75.80770000000001,
+              22.7296
+            ],
+            [
+              75.7977,
+              22.7296
+            ],
+            [
+              75.7977,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_1",
+        "row": 7,
+        "col": 1,
+        "ndvi": 0.35,
+        "impervious_pct": 52.3,
+        "building_density": 0.48,
+        "dist_to_water_m": 1845,
+        "dist_to_green_m": 1336,
+        "albedo_proxy": 0.236,
+        "baseline_lst": 30.34,
+        "predicted_lst": 30.4,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7196
+            ],
+            [
+              75.8177,
+              22.7196
+            ],
+            [
+              75.8177,
+              22.7296
+            ],
+            [
+              75.8077,
+              22.7296
+            ],
+            [
+              75.8077,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_2",
+        "row": 7,
+        "col": 2,
+        "ndvi": 0.338,
+        "impervious_pct": 54.4,
+        "building_density": 0.46,
+        "dist_to_water_m": 1573,
+        "dist_to_green_m": 1213,
+        "albedo_proxy": 0.231,
+        "baseline_lst": 29.88,
+        "predicted_lst": 30.18,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7196
+            ],
+            [
+              75.82770000000001,
+              22.7196
+            ],
+            [
+              75.82770000000001,
+              22.7296
+            ],
+            [
+              75.8177,
+              22.7296
+            ],
+            [
+              75.8177,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_3",
+        "row": 7,
+        "col": 3,
+        "ndvi": 0.232,
+        "impervious_pct": 67.4,
+        "building_density": 0.64,
+        "dist_to_water_m": 1321,
+        "dist_to_green_m": 1171,
+        "albedo_proxy": 0.175,
+        "baseline_lst": 31.36,
+        "predicted_lst": 31.28,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7196
+            ],
+            [
+              75.83770000000001,
+              22.7196
+            ],
+            [
+              75.83770000000001,
+              22.7296
+            ],
+            [
+              75.82770000000001,
+              22.7296
+            ],
+            [
+              75.82770000000001,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_4",
+        "row": 7,
+        "col": 4,
+        "ndvi": 0.224,
+        "impervious_pct": 67.9,
+        "building_density": 0.63,
+        "dist_to_water_m": 1159,
+        "dist_to_green_m": 1242,
+        "albedo_proxy": 0.179,
+        "baseline_lst": 32.17,
+        "predicted_lst": 32.42,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7196
+            ],
+            [
+              75.8477,
+              22.7196
+            ],
+            [
+              75.8477,
+              22.7296
+            ],
+            [
+              75.8377,
+              22.7296
+            ],
+            [
+              75.8377,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_5",
+        "row": 7,
+        "col": 5,
+        "ndvi": 0.115,
+        "impervious_pct": 88.1,
+        "building_density": 0.83,
+        "dist_to_water_m": 1112,
+        "dist_to_green_m": 1219,
+        "albedo_proxy": 0.114,
+        "baseline_lst": 34.53,
+        "predicted_lst": 34.48,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7196
+            ],
+            [
+              75.85770000000001,
+              22.7196
+            ],
+            [
+              75.85770000000001,
+              22.7296
+            ],
+            [
+              75.8477,
+              22.7296
+            ],
+            [
+              75.8477,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_6",
+        "row": 7,
+        "col": 6,
+        "ndvi": 0.05,
+        "impervious_pct": 95,
+        "building_density": 0.9,
+        "dist_to_water_m": 1168,
+        "dist_to_green_m": 1082,
+        "albedo_proxy": 0.114,
+        "baseline_lst": 35.63,
+        "predicted_lst": 35.58,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7196
+            ],
+            [
+              75.8677,
+              22.7196
+            ],
+            [
+              75.8677,
+              22.7296
+            ],
+            [
+              75.8577,
+              22.7296
+            ],
+            [
+              75.8577,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_7",
+        "row": 7,
+        "col": 7,
+        "ndvi": 0.101,
+        "impervious_pct": 85.7,
+        "building_density": 0.8,
+        "dist_to_water_m": 1279,
+        "dist_to_green_m": 932,
+        "albedo_proxy": 0.113,
+        "baseline_lst": 35.07,
+        "predicted_lst": 34.81,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7196
+            ],
+            [
+              75.8777,
+              22.7196
+            ],
+            [
+              75.8777,
+              22.7296
+            ],
+            [
+              75.8677,
+              22.7296
+            ],
+            [
+              75.8677,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_8",
+        "row": 7,
+        "col": 8,
+        "ndvi": 0.05,
+        "impervious_pct": 95,
+        "building_density": 0.89,
+        "dist_to_water_m": 1350,
+        "dist_to_green_m": 911,
+        "albedo_proxy": 0.114,
+        "baseline_lst": 36.32,
+        "predicted_lst": 36.52,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7196
+            ],
+            [
+              75.88770000000001,
+              22.7196
+            ],
+            [
+              75.88770000000001,
+              22.7296
+            ],
+            [
+              75.8777,
+              22.7296
+            ],
+            [
+              75.8777,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_9",
+        "row": 7,
+        "col": 9,
+        "ndvi": 0.15,
+        "impervious_pct": 81.3,
+        "building_density": 0.79,
+        "dist_to_water_m": 1042,
+        "dist_to_green_m": 920,
+        "albedo_proxy": 0.139,
+        "baseline_lst": 34.09,
+        "predicted_lst": 34.15,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7196
+            ],
+            [
+              75.8977,
+              22.7196
+            ],
+            [
+              75.8977,
+              22.7296
+            ],
+            [
+              75.8877,
+              22.7296
+            ],
+            [
+              75.8877,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_10",
+        "row": 7,
+        "col": 10,
+        "ndvi": 0.18,
+        "impervious_pct": 74.3,
+        "building_density": 0.67,
+        "dist_to_water_m": 795,
+        "dist_to_green_m": 869,
+        "albedo_proxy": 0.164,
+        "baseline_lst": 32.92,
+        "predicted_lst": 32.8,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7196
+            ],
+            [
+              75.9077,
+              22.7196
+            ],
+            [
+              75.9077,
+              22.7296
+            ],
+            [
+              75.8977,
+              22.7296
+            ],
+            [
+              75.8977,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_11",
+        "row": 7,
+        "col": 11,
+        "ndvi": 0.293,
+        "impervious_pct": 66.6,
+        "building_density": 0.59,
+        "dist_to_water_m": 749,
+        "dist_to_green_m": 679,
+        "albedo_proxy": 0.185,
+        "baseline_lst": 31,
+        "predicted_lst": 31.01,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7196
+            ],
+            [
+              75.91770000000001,
+              22.7196
+            ],
+            [
+              75.91770000000001,
+              22.7296
+            ],
+            [
+              75.9077,
+              22.7296
+            ],
+            [
+              75.9077,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_12",
+        "row": 7,
+        "col": 12,
+        "ndvi": 0.343,
+        "impervious_pct": 56.9,
+        "building_density": 0.52,
+        "dist_to_water_m": 841,
+        "dist_to_green_m": 596,
+        "albedo_proxy": 0.22,
+        "baseline_lst": 29.53,
+        "predicted_lst": 29.5,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_7_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7196
+            ],
+            [
+              75.9277,
+              22.7196
+            ],
+            [
+              75.9277,
+              22.7296
+            ],
+            [
+              75.9177,
+              22.7296
+            ],
+            [
+              75.9177,
+              22.7196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_7_13",
+        "row": 7,
+        "col": 13,
+        "ndvi": 0.354,
+        "impervious_pct": 59.3,
+        "building_density": 0.53,
+        "dist_to_water_m": 1010,
+        "dist_to_green_m": 684,
+        "albedo_proxy": 0.21,
+        "baseline_lst": 29.77,
+        "predicted_lst": 29.82,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.729599999999998
+            ],
+            [
+              75.7977,
+              22.729599999999998
+            ],
+            [
+              75.7977,
+              22.7396
+            ],
+            [
+              75.7877,
+              22.7396
+            ],
+            [
+              75.7877,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_0",
+        "row": 8,
+        "col": 0,
+        "ndvi": 0.471,
+        "impervious_pct": 45,
+        "building_density": 0.36,
+        "dist_to_water_m": 2268,
+        "dist_to_green_m": 1230,
+        "albedo_proxy": 0.246,
+        "baseline_lst": 28.35,
+        "predicted_lst": 28.1,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.729599999999998
+            ],
+            [
+              75.80770000000001,
+              22.729599999999998
+            ],
+            [
+              75.80770000000001,
+              22.7396
+            ],
+            [
+              75.7977,
+              22.7396
+            ],
+            [
+              75.7977,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_1",
+        "row": 8,
+        "col": 1,
+        "ndvi": 0.286,
+        "impervious_pct": 68.3,
+        "building_density": 0.61,
+        "dist_to_water_m": 2011,
+        "dist_to_green_m": 1058,
+        "albedo_proxy": 0.189,
+        "baseline_lst": 32.28,
+        "predicted_lst": 32.4,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.729599999999998
+            ],
+            [
+              75.8177,
+              22.729599999999998
+            ],
+            [
+              75.8177,
+              22.7396
+            ],
+            [
+              75.8077,
+              22.7396
+            ],
+            [
+              75.8077,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_2",
+        "row": 8,
+        "col": 2,
+        "ndvi": 0.255,
+        "impervious_pct": 68.5,
+        "building_density": 0.6,
+        "dist_to_water_m": 1767,
+        "dist_to_green_m": 949,
+        "albedo_proxy": 0.176,
+        "baseline_lst": 31.35,
+        "predicted_lst": 31.56,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.729599999999998
+            ],
+            [
+              75.82770000000001,
+              22.729599999999998
+            ],
+            [
+              75.82770000000001,
+              22.7396
+            ],
+            [
+              75.8177,
+              22.7396
+            ],
+            [
+              75.8177,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_3",
+        "row": 8,
+        "col": 3,
+        "ndvi": 0.242,
+        "impervious_pct": 67,
+        "building_density": 0.62,
+        "dist_to_water_m": 1594,
+        "dist_to_green_m": 855,
+        "albedo_proxy": 0.192,
+        "baseline_lst": 32.38,
+        "predicted_lst": 32.24,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.729599999999998
+            ],
+            [
+              75.83770000000001,
+              22.729599999999998
+            ],
+            [
+              75.83770000000001,
+              22.7396
+            ],
+            [
+              75.82770000000001,
+              22.7396
+            ],
+            [
+              75.82770000000001,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_4",
+        "row": 8,
+        "col": 4,
+        "ndvi": 0.217,
+        "impervious_pct": 77,
+        "building_density": 0.73,
+        "dist_to_water_m": 1502,
+        "dist_to_green_m": 926,
+        "albedo_proxy": 0.142,
+        "baseline_lst": 32.42,
+        "predicted_lst": 32.52,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.729599999999998
+            ],
+            [
+              75.8477,
+              22.729599999999998
+            ],
+            [
+              75.8477,
+              22.7396
+            ],
+            [
+              75.8377,
+              22.7396
+            ],
+            [
+              75.8377,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_5",
+        "row": 8,
+        "col": 5,
+        "ndvi": 0.097,
+        "impervious_pct": 87.7,
+        "building_density": 0.86,
+        "dist_to_water_m": 1431,
+        "dist_to_green_m": 1037,
+        "albedo_proxy": 0.126,
+        "baseline_lst": 35.35,
+        "predicted_lst": 35.32,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.729599999999998
+            ],
+            [
+              75.85770000000001,
+              22.729599999999998
+            ],
+            [
+              75.85770000000001,
+              22.7396
+            ],
+            [
+              75.8477,
+              22.7396
+            ],
+            [
+              75.8477,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_6",
+        "row": 8,
+        "col": 6,
+        "ndvi": 0.117,
+        "impervious_pct": 86.6,
+        "building_density": 0.86,
+        "dist_to_water_m": 1530,
+        "dist_to_green_m": 873,
+        "albedo_proxy": 0.108,
+        "baseline_lst": 34.08,
+        "predicted_lst": 33.96,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.729599999999998
+            ],
+            [
+              75.8677,
+              22.729599999999998
+            ],
+            [
+              75.8677,
+              22.7396
+            ],
+            [
+              75.8577,
+              22.7396
+            ],
+            [
+              75.8577,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_7",
+        "row": 8,
+        "col": 7,
+        "ndvi": 0.05,
+        "impervious_pct": 95,
+        "building_density": 0.9,
+        "dist_to_water_m": 1466,
+        "dist_to_green_m": 690,
+        "albedo_proxy": 0.106,
+        "baseline_lst": 36,
+        "predicted_lst": 36.03,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.729599999999998
+            ],
+            [
+              75.8777,
+              22.729599999999998
+            ],
+            [
+              75.8777,
+              22.7396
+            ],
+            [
+              75.8677,
+              22.7396
+            ],
+            [
+              75.8677,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_8",
+        "row": 8,
+        "col": 8,
+        "ndvi": 0.14,
+        "impervious_pct": 83.2,
+        "building_density": 0.81,
+        "dist_to_water_m": 1178,
+        "dist_to_green_m": 640,
+        "albedo_proxy": 0.118,
+        "baseline_lst": 33.88,
+        "predicted_lst": 33.68,
+        "ward_name": "Rajwada (Center)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.729599999999998
+            ],
+            [
+              75.88770000000001,
+              22.729599999999998
+            ],
+            [
+              75.88770000000001,
+              22.7396
+            ],
+            [
+              75.8777,
+              22.7396
+            ],
+            [
+              75.8777,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_9",
+        "row": 8,
+        "col": 9,
+        "ndvi": 0.196,
+        "impervious_pct": 71.2,
+        "building_density": 0.63,
+        "dist_to_water_m": 829,
+        "dist_to_green_m": 677,
+        "albedo_proxy": 0.165,
+        "baseline_lst": 32.39,
+        "predicted_lst": 32.5,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.729599999999998
+            ],
+            [
+              75.8977,
+              22.729599999999998
+            ],
+            [
+              75.8977,
+              22.7396
+            ],
+            [
+              75.8877,
+              22.7396
+            ],
+            [
+              75.8877,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_10",
+        "row": 8,
+        "col": 10,
+        "ndvi": 0.275,
+        "impervious_pct": 67.2,
+        "building_density": 0.6,
+        "dist_to_water_m": 522,
+        "dist_to_green_m": 856,
+        "albedo_proxy": 0.184,
+        "baseline_lst": 30.98,
+        "predicted_lst": 30.76,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.729599999999998
+            ],
+            [
+              75.9077,
+              22.729599999999998
+            ],
+            [
+              75.9077,
+              22.7396
+            ],
+            [
+              75.8977,
+              22.7396
+            ],
+            [
+              75.8977,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_11",
+        "row": 8,
+        "col": 11,
+        "ndvi": 0.264,
+        "impervious_pct": 63.2,
+        "building_density": 0.54,
+        "dist_to_water_m": 448,
+        "dist_to_green_m": 937,
+        "albedo_proxy": 0.184,
+        "baseline_lst": 30.94,
+        "predicted_lst": 31.04,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.729599999999998
+            ],
+            [
+              75.91770000000001,
+              22.729599999999998
+            ],
+            [
+              75.91770000000001,
+              22.7396
+            ],
+            [
+              75.9077,
+              22.7396
+            ],
+            [
+              75.9077,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_12",
+        "row": 8,
+        "col": 12,
+        "ndvi": 0.355,
+        "impervious_pct": 57.1,
+        "building_density": 0.47,
+        "dist_to_water_m": 559,
+        "dist_to_green_m": 886,
+        "albedo_proxy": 0.204,
+        "baseline_lst": 29.3,
+        "predicted_lst": 29.43,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_8_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.729599999999998
+            ],
+            [
+              75.9277,
+              22.729599999999998
+            ],
+            [
+              75.9277,
+              22.7396
+            ],
+            [
+              75.9177,
+              22.7396
+            ],
+            [
+              75.9177,
+              22.729599999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_8_13",
+        "row": 8,
+        "col": 13,
+        "ndvi": 0.383,
+        "impervious_pct": 50.4,
+        "building_density": 0.49,
+        "dist_to_water_m": 881,
+        "dist_to_green_m": 933,
+        "albedo_proxy": 0.23,
+        "baseline_lst": 28.7,
+        "predicted_lst": 28.4,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7396
+            ],
+            [
+              75.7977,
+              22.7396
+            ],
+            [
+              75.7977,
+              22.7496
+            ],
+            [
+              75.7877,
+              22.7496
+            ],
+            [
+              75.7877,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_0",
+        "row": 9,
+        "col": 0,
+        "ndvi": 0.435,
+        "impervious_pct": 41.8,
+        "building_density": 0.37,
+        "dist_to_water_m": 2514,
+        "dist_to_green_m": 1098,
+        "albedo_proxy": 0.284,
+        "baseline_lst": 28.42,
+        "predicted_lst": 28.33,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7396
+            ],
+            [
+              75.80770000000001,
+              22.7396
+            ],
+            [
+              75.80770000000001,
+              22.7496
+            ],
+            [
+              75.7977,
+              22.7496
+            ],
+            [
+              75.7977,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_1",
+        "row": 9,
+        "col": 1,
+        "ndvi": 0.403,
+        "impervious_pct": 49.7,
+        "building_density": 0.45,
+        "dist_to_water_m": 2266,
+        "dist_to_green_m": 845,
+        "albedo_proxy": 0.222,
+        "baseline_lst": 29.35,
+        "predicted_lst": 29.55,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7396
+            ],
+            [
+              75.8177,
+              22.7396
+            ],
+            [
+              75.8177,
+              22.7496
+            ],
+            [
+              75.8077,
+              22.7496
+            ],
+            [
+              75.8077,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_2",
+        "row": 9,
+        "col": 2,
+        "ndvi": 0.348,
+        "impervious_pct": 58.9,
+        "building_density": 0.53,
+        "dist_to_water_m": 2140,
+        "dist_to_green_m": 709,
+        "albedo_proxy": 0.227,
+        "baseline_lst": 30.23,
+        "predicted_lst": 29.99,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7396
+            ],
+            [
+              75.82770000000001,
+              22.7396
+            ],
+            [
+              75.82770000000001,
+              22.7496
+            ],
+            [
+              75.8177,
+              22.7496
+            ],
+            [
+              75.8177,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_3",
+        "row": 9,
+        "col": 3,
+        "ndvi": 0.302,
+        "impervious_pct": 64.4,
+        "building_density": 0.61,
+        "dist_to_water_m": 1889,
+        "dist_to_green_m": 581,
+        "albedo_proxy": 0.2,
+        "baseline_lst": 30.41,
+        "predicted_lst": 30.14,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7396
+            ],
+            [
+              75.83770000000001,
+              22.7396
+            ],
+            [
+              75.83770000000001,
+              22.7496
+            ],
+            [
+              75.82770000000001,
+              22.7496
+            ],
+            [
+              75.82770000000001,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_4",
+        "row": 9,
+        "col": 4,
+        "ndvi": 0.269,
+        "impervious_pct": 66.9,
+        "building_density": 0.62,
+        "dist_to_water_m": 1852,
+        "dist_to_green_m": 673,
+        "albedo_proxy": 0.171,
+        "baseline_lst": 31.74,
+        "predicted_lst": 31.53,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7396
+            ],
+            [
+              75.8477,
+              22.7396
+            ],
+            [
+              75.8477,
+              22.7496
+            ],
+            [
+              75.8377,
+              22.7496
+            ],
+            [
+              75.8377,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_5",
+        "row": 9,
+        "col": 5,
+        "ndvi": 0.221,
+        "impervious_pct": 77.1,
+        "building_density": 0.71,
+        "dist_to_water_m": 1761,
+        "dist_to_green_m": 837,
+        "albedo_proxy": 0.138,
+        "baseline_lst": 33.2,
+        "predicted_lst": 33.39,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7396
+            ],
+            [
+              75.85770000000001,
+              22.7396
+            ],
+            [
+              75.85770000000001,
+              22.7496
+            ],
+            [
+              75.8477,
+              22.7496
+            ],
+            [
+              75.8477,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_6",
+        "row": 9,
+        "col": 6,
+        "ndvi": 0.186,
+        "impervious_pct": 81.4,
+        "building_density": 0.73,
+        "dist_to_water_m": 1826,
+        "dist_to_green_m": 698,
+        "albedo_proxy": 0.139,
+        "baseline_lst": 33.37,
+        "predicted_lst": 33.17,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7396
+            ],
+            [
+              75.8677,
+              22.7396
+            ],
+            [
+              75.8677,
+              22.7496
+            ],
+            [
+              75.8577,
+              22.7496
+            ],
+            [
+              75.8577,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_7",
+        "row": 9,
+        "col": 7,
+        "ndvi": 0.135,
+        "impervious_pct": 86.3,
+        "building_density": 0.78,
+        "dist_to_water_m": 1467,
+        "dist_to_green_m": 460,
+        "albedo_proxy": 0.138,
+        "baseline_lst": 33.74,
+        "predicted_lst": 33.81,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7396
+            ],
+            [
+              75.8777,
+              22.7396
+            ],
+            [
+              75.8777,
+              22.7496
+            ],
+            [
+              75.8677,
+              22.7496
+            ],
+            [
+              75.8677,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_8",
+        "row": 9,
+        "col": 8,
+        "ndvi": 0.204,
+        "impervious_pct": 76.8,
+        "building_density": 0.77,
+        "dist_to_water_m": 1106,
+        "dist_to_green_m": 324,
+        "albedo_proxy": 0.165,
+        "baseline_lst": 32.43,
+        "predicted_lst": 32.63,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7396
+            ],
+            [
+              75.88770000000001,
+              22.7396
+            ],
+            [
+              75.88770000000001,
+              22.7496
+            ],
+            [
+              75.8777,
+              22.7496
+            ],
+            [
+              75.8777,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_9",
+        "row": 9,
+        "col": 9,
+        "ndvi": 0.147,
+        "impervious_pct": 83.5,
+        "building_density": 0.74,
+        "dist_to_water_m": 700,
+        "dist_to_green_m": 437,
+        "albedo_proxy": 0.149,
+        "baseline_lst": 33.57,
+        "predicted_lst": 33.51,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7396
+            ],
+            [
+              75.8977,
+              22.7396
+            ],
+            [
+              75.8977,
+              22.7496
+            ],
+            [
+              75.8877,
+              22.7496
+            ],
+            [
+              75.8877,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_10",
+        "row": 9,
+        "col": 10,
+        "ndvi": 0.158,
+        "impervious_pct": 80.4,
+        "building_density": 0.76,
+        "dist_to_water_m": 427,
+        "dist_to_green_m": 652,
+        "albedo_proxy": 0.138,
+        "baseline_lst": 32.38,
+        "predicted_lst": 32.59,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7396
+            ],
+            [
+              75.9077,
+              22.7396
+            ],
+            [
+              75.9077,
+              22.7496
+            ],
+            [
+              75.8977,
+              22.7496
+            ],
+            [
+              75.8977,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_11",
+        "row": 9,
+        "col": 11,
+        "ndvi": 0.302,
+        "impervious_pct": 63.4,
+        "building_density": 0.58,
+        "dist_to_water_m": 50,
+        "dist_to_green_m": 959,
+        "albedo_proxy": 0.19,
+        "baseline_lst": 29.6,
+        "predicted_lst": 29.64,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7396
+            ],
+            [
+              75.91770000000001,
+              22.7396
+            ],
+            [
+              75.91770000000001,
+              22.7496
+            ],
+            [
+              75.9077,
+              22.7496
+            ],
+            [
+              75.9077,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_12",
+        "row": 9,
+        "col": 12,
+        "ndvi": 0.267,
+        "impervious_pct": 65.1,
+        "building_density": 0.6,
+        "dist_to_water_m": 369,
+        "dist_to_green_m": 1191,
+        "albedo_proxy": 0.188,
+        "baseline_lst": 30.19,
+        "predicted_lst": 30.33,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_9_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7396
+            ],
+            [
+              75.9277,
+              22.7396
+            ],
+            [
+              75.9277,
+              22.7496
+            ],
+            [
+              75.9177,
+              22.7496
+            ],
+            [
+              75.9177,
+              22.7396
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_9_13",
+        "row": 9,
+        "col": 13,
+        "ndvi": 0.376,
+        "impervious_pct": 58,
+        "building_density": 0.54,
+        "dist_to_water_m": 792,
+        "dist_to_green_m": 1169,
+        "albedo_proxy": 0.208,
+        "baseline_lst": 29.25,
+        "predicted_lst": 29.53,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7496
+            ],
+            [
+              75.7977,
+              22.7496
+            ],
+            [
+              75.7977,
+              22.759600000000002
+            ],
+            [
+              75.7877,
+              22.759600000000002
+            ],
+            [
+              75.7877,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_0",
+        "row": 10,
+        "col": 0,
+        "ndvi": 0.372,
+        "impervious_pct": 52.8,
+        "building_density": 0.52,
+        "dist_to_water_m": 2758,
+        "dist_to_green_m": 920,
+        "albedo_proxy": 0.249,
+        "baseline_lst": 29.68,
+        "predicted_lst": 29.97,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7496
+            ],
+            [
+              75.80770000000001,
+              22.7496
+            ],
+            [
+              75.80770000000001,
+              22.759600000000002
+            ],
+            [
+              75.7977,
+              22.759600000000002
+            ],
+            [
+              75.7977,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_1",
+        "row": 10,
+        "col": 1,
+        "ndvi": 0.411,
+        "impervious_pct": 52.5,
+        "building_density": 0.44,
+        "dist_to_water_m": 2583,
+        "dist_to_green_m": 679,
+        "albedo_proxy": 0.235,
+        "baseline_lst": 29.5,
+        "predicted_lst": 29.39,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7496
+            ],
+            [
+              75.8177,
+              22.7496
+            ],
+            [
+              75.8177,
+              22.759600000000002
+            ],
+            [
+              75.8077,
+              22.759600000000002
+            ],
+            [
+              75.8077,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_2",
+        "row": 10,
+        "col": 2,
+        "ndvi": 0.305,
+        "impervious_pct": 58.3,
+        "building_density": 0.49,
+        "dist_to_water_m": 2415,
+        "dist_to_green_m": 468,
+        "albedo_proxy": 0.224,
+        "baseline_lst": 30.82,
+        "predicted_lst": 31.09,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7496
+            ],
+            [
+              75.82770000000001,
+              22.7496
+            ],
+            [
+              75.82770000000001,
+              22.759600000000002
+            ],
+            [
+              75.8177,
+              22.759600000000002
+            ],
+            [
+              75.8177,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_3",
+        "row": 10,
+        "col": 3,
+        "ndvi": 0.228,
+        "impervious_pct": 74.2,
+        "building_density": 0.71,
+        "dist_to_water_m": 2254,
+        "dist_to_green_m": 302,
+        "albedo_proxy": 0.18,
+        "baseline_lst": 31.87,
+        "predicted_lst": 31.79,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7496
+            ],
+            [
+              75.83770000000001,
+              22.7496
+            ],
+            [
+              75.83770000000001,
+              22.759600000000002
+            ],
+            [
+              75.82770000000001,
+              22.759600000000002
+            ],
+            [
+              75.82770000000001,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_4",
+        "row": 10,
+        "col": 4,
+        "ndvi": 0.25,
+        "impervious_pct": 70.3,
+        "building_density": 0.7,
+        "dist_to_water_m": 2212,
+        "dist_to_green_m": 468,
+        "albedo_proxy": 0.192,
+        "baseline_lst": 32.25,
+        "predicted_lst": 31.97,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7496
+            ],
+            [
+              75.8477,
+              22.7496
+            ],
+            [
+              75.8477,
+              22.759600000000002
+            ],
+            [
+              75.8377,
+              22.759600000000002
+            ],
+            [
+              75.8377,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_5",
+        "row": 10,
+        "col": 5,
+        "ndvi": 0.206,
+        "impervious_pct": 76.3,
+        "building_density": 0.7,
+        "dist_to_water_m": 2111,
+        "dist_to_green_m": 674,
+        "albedo_proxy": 0.139,
+        "baseline_lst": 32.68,
+        "predicted_lst": 32.97,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7496
+            ],
+            [
+              75.85770000000001,
+              22.7496
+            ],
+            [
+              75.85770000000001,
+              22.759600000000002
+            ],
+            [
+              75.8477,
+              22.759600000000002
+            ],
+            [
+              75.8477,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_6",
+        "row": 10,
+        "col": 6,
+        "ndvi": 0.239,
+        "impervious_pct": 75.1,
+        "building_density": 0.68,
+        "dist_to_water_m": 1880,
+        "dist_to_green_m": 591,
+        "albedo_proxy": 0.153,
+        "baseline_lst": 32.87,
+        "predicted_lst": 32.6,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7496
+            ],
+            [
+              75.8677,
+              22.7496
+            ],
+            [
+              75.8677,
+              22.759600000000002
+            ],
+            [
+              75.8577,
+              22.759600000000002
+            ],
+            [
+              75.8577,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_7",
+        "row": 10,
+        "col": 7,
+        "ndvi": 0.239,
+        "impervious_pct": 68.5,
+        "building_density": 0.63,
+        "dist_to_water_m": 1502,
+        "dist_to_green_m": 329,
+        "albedo_proxy": 0.197,
+        "baseline_lst": 31.07,
+        "predicted_lst": 31.09,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7496
+            ],
+            [
+              75.8777,
+              22.7496
+            ],
+            [
+              75.8777,
+              22.759600000000002
+            ],
+            [
+              75.8677,
+              22.759600000000002
+            ],
+            [
+              75.8677,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_8",
+        "row": 10,
+        "col": 8,
+        "ndvi": 0.179,
+        "impervious_pct": 76.9,
+        "building_density": 0.73,
+        "dist_to_water_m": 1205,
+        "dist_to_green_m": 50,
+        "albedo_proxy": 0.154,
+        "baseline_lst": 31.86,
+        "predicted_lst": 32.16,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7496
+            ],
+            [
+              75.88770000000001,
+              22.7496
+            ],
+            [
+              75.88770000000001,
+              22.759600000000002
+            ],
+            [
+              75.8777,
+              22.759600000000002
+            ],
+            [
+              75.8777,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_9",
+        "row": 10,
+        "col": 9,
+        "ndvi": 0.271,
+        "impervious_pct": 63.5,
+        "building_density": 0.59,
+        "dist_to_water_m": 879,
+        "dist_to_green_m": 290,
+        "albedo_proxy": 0.179,
+        "baseline_lst": 30.34,
+        "predicted_lst": 30.45,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7496
+            ],
+            [
+              75.8977,
+              22.7496
+            ],
+            [
+              75.8977,
+              22.759600000000002
+            ],
+            [
+              75.8877,
+              22.759600000000002
+            ],
+            [
+              75.8877,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_10",
+        "row": 10,
+        "col": 10,
+        "ndvi": 0.306,
+        "impervious_pct": 60.1,
+        "building_density": 0.56,
+        "dist_to_water_m": 561,
+        "dist_to_green_m": 624,
+        "albedo_proxy": 0.191,
+        "baseline_lst": 29.76,
+        "predicted_lst": 29.69,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7496
+            ],
+            [
+              75.9077,
+              22.7496
+            ],
+            [
+              75.9077,
+              22.759600000000002
+            ],
+            [
+              75.8977,
+              22.759600000000002
+            ],
+            [
+              75.8977,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_11",
+        "row": 10,
+        "col": 11,
+        "ndvi": 0.333,
+        "impervious_pct": 63.3,
+        "building_density": 0.55,
+        "dist_to_water_m": 398,
+        "dist_to_green_m": 869,
+        "albedo_proxy": 0.194,
+        "baseline_lst": 30.05,
+        "predicted_lst": 30.24,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7496
+            ],
+            [
+              75.91770000000001,
+              22.7496
+            ],
+            [
+              75.91770000000001,
+              22.759600000000002
+            ],
+            [
+              75.9077,
+              22.759600000000002
+            ],
+            [
+              75.9077,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_12",
+        "row": 10,
+        "col": 12,
+        "ndvi": 0.365,
+        "impervious_pct": 60,
+        "building_density": 0.57,
+        "dist_to_water_m": 558,
+        "dist_to_green_m": 1175,
+        "albedo_proxy": 0.207,
+        "baseline_lst": 30.19,
+        "predicted_lst": 30.03,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_10_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7496
+            ],
+            [
+              75.9277,
+              22.7496
+            ],
+            [
+              75.9277,
+              22.759600000000002
+            ],
+            [
+              75.9177,
+              22.759600000000002
+            ],
+            [
+              75.9177,
+              22.7496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_10_13",
+        "row": 10,
+        "col": 13,
+        "ndvi": 0.391,
+        "impervious_pct": 51.8,
+        "building_density": 0.43,
+        "dist_to_water_m": 798,
+        "dist_to_green_m": 1487,
+        "albedo_proxy": 0.252,
+        "baseline_lst": 28.87,
+        "predicted_lst": 28.81,
+        "ward_name": "Khajrana (East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7596
+            ],
+            [
+              75.7977,
+              22.7596
+            ],
+            [
+              75.7977,
+              22.7696
+            ],
+            [
+              75.7877,
+              22.7696
+            ],
+            [
+              75.7877,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_0",
+        "row": 11,
+        "col": 0,
+        "ndvi": 0.456,
+        "impervious_pct": 45.7,
+        "building_density": 0.36,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 879,
+        "albedo_proxy": 0.239,
+        "baseline_lst": 27.93,
+        "predicted_lst": 27.65,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7596
+            ],
+            [
+              75.80770000000001,
+              22.7596
+            ],
+            [
+              75.80770000000001,
+              22.7696
+            ],
+            [
+              75.7977,
+              22.7696
+            ],
+            [
+              75.7977,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_1",
+        "row": 11,
+        "col": 1,
+        "ndvi": 0.407,
+        "impervious_pct": 53.1,
+        "building_density": 0.48,
+        "dist_to_water_m": 2900,
+        "dist_to_green_m": 577,
+        "albedo_proxy": 0.248,
+        "baseline_lst": 29.24,
+        "predicted_lst": 29.37,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7596
+            ],
+            [
+              75.8177,
+              22.7596
+            ],
+            [
+              75.8177,
+              22.7696
+            ],
+            [
+              75.8077,
+              22.7696
+            ],
+            [
+              75.8077,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_2",
+        "row": 11,
+        "col": 2,
+        "ndvi": 0.329,
+        "impervious_pct": 64.5,
+        "building_density": 0.56,
+        "dist_to_water_m": 2746,
+        "dist_to_green_m": 348,
+        "albedo_proxy": 0.207,
+        "baseline_lst": 30.59,
+        "predicted_lst": 30.4,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7596
+            ],
+            [
+              75.82770000000001,
+              22.7596
+            ],
+            [
+              75.82770000000001,
+              22.7696
+            ],
+            [
+              75.8177,
+              22.7696
+            ],
+            [
+              75.8177,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_3",
+        "row": 11,
+        "col": 3,
+        "ndvi": 0.313,
+        "impervious_pct": 66.4,
+        "building_density": 0.6,
+        "dist_to_water_m": 2647,
+        "dist_to_green_m": 88,
+        "albedo_proxy": 0.172,
+        "baseline_lst": 31,
+        "predicted_lst": 30.73,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7596
+            ],
+            [
+              75.83770000000001,
+              22.7596
+            ],
+            [
+              75.83770000000001,
+              22.7696
+            ],
+            [
+              75.82770000000001,
+              22.7696
+            ],
+            [
+              75.82770000000001,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_4",
+        "row": 11,
+        "col": 4,
+        "ndvi": 0.243,
+        "impervious_pct": 67.7,
+        "building_density": 0.67,
+        "dist_to_water_m": 2499,
+        "dist_to_green_m": 321,
+        "albedo_proxy": 0.201,
+        "baseline_lst": 31.28,
+        "predicted_lst": 31.25,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7596
+            ],
+            [
+              75.8477,
+              22.7596
+            ],
+            [
+              75.8477,
+              22.7696
+            ],
+            [
+              75.8377,
+              22.7696
+            ],
+            [
+              75.8377,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_5",
+        "row": 11,
+        "col": 5,
+        "ndvi": 0.253,
+        "impervious_pct": 69.2,
+        "building_density": 0.62,
+        "dist_to_water_m": 2244,
+        "dist_to_green_m": 646,
+        "albedo_proxy": 0.162,
+        "baseline_lst": 32.5,
+        "predicted_lst": 32.46,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7596
+            ],
+            [
+              75.85770000000001,
+              22.7596
+            ],
+            [
+              75.85770000000001,
+              22.7696
+            ],
+            [
+              75.8477,
+              22.7696
+            ],
+            [
+              75.8477,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_6",
+        "row": 11,
+        "col": 6,
+        "ndvi": 0.224,
+        "impervious_pct": 72.8,
+        "building_density": 0.69,
+        "dist_to_water_m": 1889,
+        "dist_to_green_m": 697,
+        "albedo_proxy": 0.153,
+        "baseline_lst": 32.05,
+        "predicted_lst": 32.15,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7596
+            ],
+            [
+              75.8677,
+              22.7596
+            ],
+            [
+              75.8677,
+              22.7696
+            ],
+            [
+              75.8577,
+              22.7696
+            ],
+            [
+              75.8577,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_7",
+        "row": 11,
+        "col": 7,
+        "ndvi": 0.181,
+        "impervious_pct": 78.4,
+        "building_density": 0.78,
+        "dist_to_water_m": 1619,
+        "dist_to_green_m": 480,
+        "albedo_proxy": 0.154,
+        "baseline_lst": 33.42,
+        "predicted_lst": 33.42,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7596
+            ],
+            [
+              75.8777,
+              22.7596
+            ],
+            [
+              75.8777,
+              22.7696
+            ],
+            [
+              75.8677,
+              22.7696
+            ],
+            [
+              75.8677,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_8",
+        "row": 11,
+        "col": 8,
+        "ndvi": 0.22,
+        "impervious_pct": 68.4,
+        "building_density": 0.62,
+        "dist_to_water_m": 1313,
+        "dist_to_green_m": 324,
+        "albedo_proxy": 0.18,
+        "baseline_lst": 31.93,
+        "predicted_lst": 31.68,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7596
+            ],
+            [
+              75.88770000000001,
+              22.7596
+            ],
+            [
+              75.88770000000001,
+              22.7696
+            ],
+            [
+              75.8777,
+              22.7696
+            ],
+            [
+              75.8777,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_9",
+        "row": 11,
+        "col": 9,
+        "ndvi": 0.301,
+        "impervious_pct": 65.9,
+        "building_density": 0.63,
+        "dist_to_water_m": 1035,
+        "dist_to_green_m": 443,
+        "albedo_proxy": 0.179,
+        "baseline_lst": 31.27,
+        "predicted_lst": 31.49,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7596
+            ],
+            [
+              75.8977,
+              22.7596
+            ],
+            [
+              75.8977,
+              22.7696
+            ],
+            [
+              75.8877,
+              22.7696
+            ],
+            [
+              75.8877,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_10",
+        "row": 11,
+        "col": 10,
+        "ndvi": 0.229,
+        "impervious_pct": 70.4,
+        "building_density": 0.63,
+        "dist_to_water_m": 848,
+        "dist_to_green_m": 701,
+        "albedo_proxy": 0.185,
+        "baseline_lst": 31.65,
+        "predicted_lst": 31.49,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7596
+            ],
+            [
+              75.9077,
+              22.7596
+            ],
+            [
+              75.9077,
+              22.7696
+            ],
+            [
+              75.8977,
+              22.7696
+            ],
+            [
+              75.8977,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_11",
+        "row": 11,
+        "col": 11,
+        "ndvi": 0.262,
+        "impervious_pct": 67.9,
+        "building_density": 0.63,
+        "dist_to_water_m": 795,
+        "dist_to_green_m": 966,
+        "albedo_proxy": 0.189,
+        "baseline_lst": 31.13,
+        "predicted_lst": 31.12,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7596
+            ],
+            [
+              75.91770000000001,
+              22.7596
+            ],
+            [
+              75.91770000000001,
+              22.7696
+            ],
+            [
+              75.9077,
+              22.7696
+            ],
+            [
+              75.9077,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_12",
+        "row": 11,
+        "col": 12,
+        "ndvi": 0.374,
+        "impervious_pct": 52.3,
+        "building_density": 0.43,
+        "dist_to_water_m": 869,
+        "dist_to_green_m": 1235,
+        "albedo_proxy": 0.227,
+        "baseline_lst": 29.18,
+        "predicted_lst": 29.43,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_11_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7596
+            ],
+            [
+              75.9277,
+              22.7596
+            ],
+            [
+              75.9277,
+              22.7696
+            ],
+            [
+              75.9177,
+              22.7696
+            ],
+            [
+              75.9177,
+              22.7596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_11_13",
+        "row": 11,
+        "col": 13,
+        "ndvi": 0.362,
+        "impervious_pct": 54.2,
+        "building_density": 0.49,
+        "dist_to_water_m": 994,
+        "dist_to_green_m": 1516,
+        "albedo_proxy": 0.233,
+        "baseline_lst": 29.49,
+        "predicted_lst": 29.36,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7696
+            ],
+            [
+              75.7977,
+              22.7696
+            ],
+            [
+              75.7977,
+              22.779600000000002
+            ],
+            [
+              75.7877,
+              22.779600000000002
+            ],
+            [
+              75.7877,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_0",
+        "row": 12,
+        "col": 0,
+        "ndvi": 0.503,
+        "impervious_pct": 41.1,
+        "building_density": 0.31,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 949,
+        "albedo_proxy": 0.285,
+        "baseline_lst": 27.76,
+        "predicted_lst": 27.67,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7696
+            ],
+            [
+              75.80770000000001,
+              22.7696
+            ],
+            [
+              75.80770000000001,
+              22.779600000000002
+            ],
+            [
+              75.7977,
+              22.779600000000002
+            ],
+            [
+              75.7977,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_1",
+        "row": 12,
+        "col": 1,
+        "ndvi": 0.431,
+        "impervious_pct": 44.7,
+        "building_density": 0.43,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 693,
+        "albedo_proxy": 0.243,
+        "baseline_lst": 28.14,
+        "predicted_lst": 27.92,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7696
+            ],
+            [
+              75.8177,
+              22.7696
+            ],
+            [
+              75.8177,
+              22.779600000000002
+            ],
+            [
+              75.8077,
+              22.779600000000002
+            ],
+            [
+              75.8077,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_2",
+        "row": 12,
+        "col": 2,
+        "ndvi": 0.387,
+        "impervious_pct": 54.2,
+        "building_density": 0.51,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 438,
+        "albedo_proxy": 0.232,
+        "baseline_lst": 29.66,
+        "predicted_lst": 29.7,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7696
+            ],
+            [
+              75.82770000000001,
+              22.7696
+            ],
+            [
+              75.82770000000001,
+              22.779600000000002
+            ],
+            [
+              75.8177,
+              22.779600000000002
+            ],
+            [
+              75.8177,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_3",
+        "row": 12,
+        "col": 3,
+        "ndvi": 0.314,
+        "impervious_pct": 59.8,
+        "building_density": 0.54,
+        "dist_to_water_m": 2960,
+        "dist_to_green_m": 363,
+        "albedo_proxy": 0.225,
+        "baseline_lst": 30.69,
+        "predicted_lst": 30.44,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7696
+            ],
+            [
+              75.83770000000001,
+              22.7696
+            ],
+            [
+              75.83770000000001,
+              22.779600000000002
+            ],
+            [
+              75.82770000000001,
+              22.779600000000002
+            ],
+            [
+              75.82770000000001,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_4",
+        "row": 12,
+        "col": 4,
+        "ndvi": 0.374,
+        "impervious_pct": 51.7,
+        "building_density": 0.49,
+        "dist_to_water_m": 2742,
+        "dist_to_green_m": 465,
+        "albedo_proxy": 0.248,
+        "baseline_lst": 28.89,
+        "predicted_lst": 28.62,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7696
+            ],
+            [
+              75.8477,
+              22.7696
+            ],
+            [
+              75.8477,
+              22.779600000000002
+            ],
+            [
+              75.8377,
+              22.779600000000002
+            ],
+            [
+              75.8377,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_5",
+        "row": 12,
+        "col": 5,
+        "ndvi": 0.341,
+        "impervious_pct": 54.4,
+        "building_density": 0.54,
+        "dist_to_water_m": 2423,
+        "dist_to_green_m": 697,
+        "albedo_proxy": 0.218,
+        "baseline_lst": 30.19,
+        "predicted_lst": 30.04,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7696
+            ],
+            [
+              75.85770000000001,
+              22.7696
+            ],
+            [
+              75.85770000000001,
+              22.779600000000002
+            ],
+            [
+              75.8477,
+              22.779600000000002
+            ],
+            [
+              75.8477,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_6",
+        "row": 12,
+        "col": 6,
+        "ndvi": 0.307,
+        "impervious_pct": 63.8,
+        "building_density": 0.6,
+        "dist_to_water_m": 2075,
+        "dist_to_green_m": 828,
+        "albedo_proxy": 0.207,
+        "baseline_lst": 30.82,
+        "predicted_lst": 30.57,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7696
+            ],
+            [
+              75.8677,
+              22.7696
+            ],
+            [
+              75.8677,
+              22.779600000000002
+            ],
+            [
+              75.8577,
+              22.779600000000002
+            ],
+            [
+              75.8577,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_7",
+        "row": 12,
+        "col": 7,
+        "ndvi": 0.333,
+        "impervious_pct": 61.8,
+        "building_density": 0.55,
+        "dist_to_water_m": 1844,
+        "dist_to_green_m": 663,
+        "albedo_proxy": 0.221,
+        "baseline_lst": 31.03,
+        "predicted_lst": 31.14,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7696
+            ],
+            [
+              75.8777,
+              22.7696
+            ],
+            [
+              75.8777,
+              22.779600000000002
+            ],
+            [
+              75.8677,
+              22.779600000000002
+            ],
+            [
+              75.8677,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_8",
+        "row": 12,
+        "col": 8,
+        "ndvi": 0.317,
+        "impervious_pct": 65.9,
+        "building_density": 0.59,
+        "dist_to_water_m": 1564,
+        "dist_to_green_m": 594,
+        "albedo_proxy": 0.205,
+        "baseline_lst": 30.76,
+        "predicted_lst": 31.06,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7696
+            ],
+            [
+              75.88770000000001,
+              22.7696
+            ],
+            [
+              75.88770000000001,
+              22.779600000000002
+            ],
+            [
+              75.8777,
+              22.779600000000002
+            ],
+            [
+              75.8777,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_9",
+        "row": 12,
+        "col": 9,
+        "ndvi": 0.314,
+        "impervious_pct": 63.4,
+        "building_density": 0.55,
+        "dist_to_water_m": 1310,
+        "dist_to_green_m": 686,
+        "albedo_proxy": 0.181,
+        "baseline_lst": 30.68,
+        "predicted_lst": 30.61,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7696
+            ],
+            [
+              75.8977,
+              22.7696
+            ],
+            [
+              75.8977,
+              22.779600000000002
+            ],
+            [
+              75.8877,
+              22.779600000000002
+            ],
+            [
+              75.8877,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_10",
+        "row": 12,
+        "col": 10,
+        "ndvi": 0.282,
+        "impervious_pct": 65,
+        "building_density": 0.57,
+        "dist_to_water_m": 1189,
+        "dist_to_green_m": 807,
+        "albedo_proxy": 0.18,
+        "baseline_lst": 30.9,
+        "predicted_lst": 31.07,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7696
+            ],
+            [
+              75.9077,
+              22.7696
+            ],
+            [
+              75.9077,
+              22.779600000000002
+            ],
+            [
+              75.8977,
+              22.779600000000002
+            ],
+            [
+              75.8977,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_11",
+        "row": 12,
+        "col": 11,
+        "ndvi": 0.447,
+        "impervious_pct": 41.8,
+        "building_density": 0.33,
+        "dist_to_water_m": 1122,
+        "dist_to_green_m": 1040,
+        "albedo_proxy": 0.264,
+        "baseline_lst": 27.29,
+        "predicted_lst": 27.19,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7696
+            ],
+            [
+              75.91770000000001,
+              22.7696
+            ],
+            [
+              75.91770000000001,
+              22.779600000000002
+            ],
+            [
+              75.9077,
+              22.779600000000002
+            ],
+            [
+              75.9077,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_12",
+        "row": 12,
+        "col": 12,
+        "ndvi": 0.4,
+        "impervious_pct": 49.1,
+        "building_density": 0.41,
+        "dist_to_water_m": 1118,
+        "dist_to_green_m": 1312,
+        "albedo_proxy": 0.243,
+        "baseline_lst": 28.68,
+        "predicted_lst": 28.93,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_12_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7696
+            ],
+            [
+              75.9277,
+              22.7696
+            ],
+            [
+              75.9277,
+              22.779600000000002
+            ],
+            [
+              75.9177,
+              22.779600000000002
+            ],
+            [
+              75.9177,
+              22.7696
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_12_13",
+        "row": 12,
+        "col": 13,
+        "ndvi": 0.504,
+        "impervious_pct": 36.6,
+        "building_density": 0.3,
+        "dist_to_water_m": 1268,
+        "dist_to_green_m": 1539,
+        "albedo_proxy": 0.283,
+        "baseline_lst": 26.8,
+        "predicted_lst": 27.09,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7877,
+              22.7796
+            ],
+            [
+              75.7977,
+              22.7796
+            ],
+            [
+              75.7977,
+              22.7896
+            ],
+            [
+              75.7877,
+              22.7896
+            ],
+            [
+              75.7877,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_0",
+        "row": 13,
+        "col": 0,
+        "ndvi": 0.51,
+        "impervious_pct": 40.4,
+        "building_density": 0.31,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 1048,
+        "albedo_proxy": 0.268,
+        "baseline_lst": 27.92,
+        "predicted_lst": 28.15,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7977,
+              22.7796
+            ],
+            [
+              75.80770000000001,
+              22.7796
+            ],
+            [
+              75.80770000000001,
+              22.7896
+            ],
+            [
+              75.7977,
+              22.7896
+            ],
+            [
+              75.7977,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_1",
+        "row": 13,
+        "col": 1,
+        "ndvi": 0.408,
+        "impervious_pct": 50.7,
+        "building_density": 0.45,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 837,
+        "albedo_proxy": 0.231,
+        "baseline_lst": 29.67,
+        "predicted_lst": 29.91,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8077,
+              22.7796
+            ],
+            [
+              75.8177,
+              22.7796
+            ],
+            [
+              75.8177,
+              22.7896
+            ],
+            [
+              75.8077,
+              22.7896
+            ],
+            [
+              75.8077,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_2",
+        "row": 13,
+        "col": 2,
+        "ndvi": 0.434,
+        "impervious_pct": 45.8,
+        "building_density": 0.4,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 670,
+        "albedo_proxy": 0.271,
+        "baseline_lst": 28.52,
+        "predicted_lst": 28.51,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8177,
+              22.7796
+            ],
+            [
+              75.82770000000001,
+              22.7796
+            ],
+            [
+              75.82770000000001,
+              22.7896
+            ],
+            [
+              75.8177,
+              22.7896
+            ],
+            [
+              75.8177,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_3",
+        "row": 13,
+        "col": 3,
+        "ndvi": 0.471,
+        "impervious_pct": 44.2,
+        "building_density": 0.39,
+        "dist_to_water_m": 3000,
+        "dist_to_green_m": 616,
+        "albedo_proxy": 0.277,
+        "baseline_lst": 27.41,
+        "predicted_lst": 27.62,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.82770000000001,
+              22.7796
+            ],
+            [
+              75.83770000000001,
+              22.7796
+            ],
+            [
+              75.83770000000001,
+              22.7896
+            ],
+            [
+              75.82770000000001,
+              22.7896
+            ],
+            [
+              75.82770000000001,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_4",
+        "row": 13,
+        "col": 4,
+        "ndvi": 0.417,
+        "impervious_pct": 47.3,
+        "building_density": 0.45,
+        "dist_to_water_m": 2870,
+        "dist_to_green_m": 656,
+        "albedo_proxy": 0.262,
+        "baseline_lst": 28.17,
+        "predicted_lst": 28.13,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_5",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8377,
+              22.7796
+            ],
+            [
+              75.8477,
+              22.7796
+            ],
+            [
+              75.8477,
+              22.7896
+            ],
+            [
+              75.8377,
+              22.7896
+            ],
+            [
+              75.8377,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_5",
+        "row": 13,
+        "col": 5,
+        "ndvi": 0.405,
+        "impervious_pct": 53.5,
+        "building_density": 0.49,
+        "dist_to_water_m": 2590,
+        "dist_to_green_m": 855,
+        "albedo_proxy": 0.238,
+        "baseline_lst": 29.85,
+        "predicted_lst": 29.72,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_6",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8477,
+              22.7796
+            ],
+            [
+              75.85770000000001,
+              22.7796
+            ],
+            [
+              75.85770000000001,
+              22.7896
+            ],
+            [
+              75.8477,
+              22.7896
+            ],
+            [
+              75.8477,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_6",
+        "row": 13,
+        "col": 6,
+        "ndvi": 0.404,
+        "impervious_pct": 53.4,
+        "building_density": 0.45,
+        "dist_to_water_m": 2285,
+        "dist_to_green_m": 1042,
+        "albedo_proxy": 0.23,
+        "baseline_lst": 29.64,
+        "predicted_lst": 29.39,
+        "ward_name": "Sudama Nagar (North-West)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_7",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8577,
+              22.7796
+            ],
+            [
+              75.8677,
+              22.7796
+            ],
+            [
+              75.8677,
+              22.7896
+            ],
+            [
+              75.8577,
+              22.7896
+            ],
+            [
+              75.8577,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_7",
+        "row": 13,
+        "col": 7,
+        "ndvi": 0.329,
+        "impervious_pct": 56.1,
+        "building_density": 0.47,
+        "dist_to_water_m": 2049,
+        "dist_to_green_m": 899,
+        "albedo_proxy": 0.215,
+        "baseline_lst": 30.16,
+        "predicted_lst": 30.22,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8677,
+              22.7796
+            ],
+            [
+              75.8777,
+              22.7796
+            ],
+            [
+              75.8777,
+              22.7896
+            ],
+            [
+              75.8677,
+              22.7896
+            ],
+            [
+              75.8677,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_8",
+        "row": 13,
+        "col": 8,
+        "ndvi": 0.411,
+        "impervious_pct": 47.2,
+        "building_density": 0.4,
+        "dist_to_water_m": 1845,
+        "dist_to_green_m": 909,
+        "albedo_proxy": 0.241,
+        "baseline_lst": 29.28,
+        "predicted_lst": 29.33,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8777,
+              22.7796
+            ],
+            [
+              75.88770000000001,
+              22.7796
+            ],
+            [
+              75.88770000000001,
+              22.7896
+            ],
+            [
+              75.8777,
+              22.7896
+            ],
+            [
+              75.8777,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_9",
+        "row": 13,
+        "col": 9,
+        "ndvi": 0.381,
+        "impervious_pct": 55.9,
+        "building_density": 0.56,
+        "dist_to_water_m": 1590,
+        "dist_to_green_m": 970,
+        "albedo_proxy": 0.221,
+        "baseline_lst": 29.7,
+        "predicted_lst": 29.98,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8877,
+              22.7796
+            ],
+            [
+              75.8977,
+              22.7796
+            ],
+            [
+              75.8977,
+              22.7896
+            ],
+            [
+              75.8877,
+              22.7896
+            ],
+            [
+              75.8877,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_10",
+        "row": 13,
+        "col": 10,
+        "ndvi": 0.339,
+        "impervious_pct": 55.5,
+        "building_density": 0.5,
+        "dist_to_water_m": 1457,
+        "dist_to_green_m": 1033,
+        "albedo_proxy": 0.217,
+        "baseline_lst": 30.05,
+        "predicted_lst": 30.05,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8977,
+              22.7796
+            ],
+            [
+              75.9077,
+              22.7796
+            ],
+            [
+              75.9077,
+              22.7896
+            ],
+            [
+              75.8977,
+              22.7896
+            ],
+            [
+              75.8977,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_11",
+        "row": 13,
+        "col": 11,
+        "ndvi": 0.407,
+        "impervious_pct": 54,
+        "building_density": 0.49,
+        "dist_to_water_m": 1459,
+        "dist_to_green_m": 1258,
+        "albedo_proxy": 0.213,
+        "baseline_lst": 28.99,
+        "predicted_lst": 28.82,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9077,
+              22.7796
+            ],
+            [
+              75.91770000000001,
+              22.7796
+            ],
+            [
+              75.91770000000001,
+              22.7896
+            ],
+            [
+              75.9077,
+              22.7896
+            ],
+            [
+              75.9077,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_12",
+        "row": 13,
+        "col": 12,
+        "ndvi": 0.472,
+        "impervious_pct": 45.3,
+        "building_density": 0.4,
+        "dist_to_water_m": 1543,
+        "dist_to_green_m": 1486,
+        "albedo_proxy": 0.266,
+        "baseline_lst": 28.19,
+        "predicted_lst": 28.41,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indore_13_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.9177,
+              22.7796
+            ],
+            [
+              75.9277,
+              22.7796
+            ],
+            [
+              75.9277,
+              22.7896
+            ],
+            [
+              75.9177,
+              22.7896
+            ],
+            [
+              75.9177,
+              22.7796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "cell_id": "indore_13_13",
+        "row": 13,
+        "col": 13,
+        "ndvi": 0.483,
+        "impervious_pct": 38.4,
+        "building_density": 0.33,
+        "dist_to_water_m": 1568,
+        "dist_to_green_m": 1665,
+        "albedo_proxy": 0.268,
+        "baseline_lst": 27.99,
+        "predicted_lst": 28.17,
+        "ward_name": "Vijay Nagar (North-East)"
+      }
+    }
+  ]
+}
